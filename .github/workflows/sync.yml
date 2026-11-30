@@ -35,6 +35,29 @@ jobs:
         run: python3 -m unittest discover -s tests
       - name: Build rules from official snapshot
         run: python3 sync_rules.py --require-complete
+      - name: Validate Shadowrocket domain sets
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          from sync_rules import LEGACY_CN_DOMAINSET, domainset_entries, read_names
+
+          root = Path('rules')
+          manifest = json.loads((root / 'manifest.json').read_bytes())
+          assert set(manifest['categories']) == set(read_names('categories.txt'))
+          for tag, category in manifest['categories'].items():
+              path = f'shadowrocket/domainset/{tag}.txt'
+              assert category['shadowrocket_domainset'] == path and path in manifest['files']
+              records = (root / category['shadowrocket_file']).read_text(encoding='utf-8').splitlines()
+              entries = sorted(domainset_entries(row.split(',', 1) for row in records))
+              assert category['shadowrocket_domainset_count'] == len(entries), path
+              assert (root / path).read_bytes() == ''.join(f'{entry}\n' for entry in entries).encode(), path
+
+          legacy = (root / LEGACY_CN_DOMAINSET).read_text(encoding='utf-8').splitlines()
+          current = (root / 'shadowrocket/domainset/cn.txt').read_text(encoding='utf-8').splitlines()
+          assert sorted(legacy) == current, 'Existing CN URL must cover the same domains'
+          PY
       - name: Validate generated script patterns
         run: |
           node <<'JS'
