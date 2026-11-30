@@ -1,0 +1,4 @@
+{
+  "trae-regional": "(?:^|[.-])(sg|us|alisg|useast|uswest)\\d*(?:[.-].*)?\\.mchost\\.guru$",
+  "chatgpt-pubsub": "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$"
+}
