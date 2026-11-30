@@ -1,1 +1,8 @@
-{}
+{
+  "onedrive": {
+    "remove": [["DOMAIN-SUFFIX", "sharepoint.cn"]]
+  },
+  "apple-cn": {
+    "add": [["DOMAIN", "maps.apple.com"]]
+  }
+}

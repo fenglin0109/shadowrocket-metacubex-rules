@@ -17,6 +17,8 @@ ROOT = Path(__file__).resolve().parent
 UPSTREAM = "MetaCubeX/meta-rules-dat"
 UPSTREAM_BRANCH = "release"
 DOMAIN_TYPES = ("DOMAIN-KEYWORD", "DOMAIN-REGEX", "DOMAIN-SUFFIX", "DOMAIN")
+DOMAINSET_TYPES = {"DOMAIN", "DOMAIN-SUFFIX"}
+LEGACY_CN_DOMAINSET = "shadowrocket/cn-domainset.txt"
 IP_SELECTORS = {"private": True, "telegram": True, "cn": False}
 SELECTOR = re.compile(r"[a-z0-9_!-]+(?:@[a-z0-9_-]+)*")
 REVISION = re.compile(r"[a-f0-9]{40}")
@@ -254,6 +256,13 @@ def rule_text(items):
     return "".join(f"{kind},{value}\n" for kind, value in sorted(set(items))).encode()
 
 
+def domainset_entries(items):
+    return {
+        ("." if kind == "DOMAIN-SUFFIX" else "") + value
+        for kind, value in items if kind in DOMAINSET_TYPES
+    }
+
+
 def sha256(data):
     return hashlib.sha256(data).hexdigest()
 
@@ -303,9 +312,12 @@ def assemble(data, geoip, revision, selectors, overrides, script_categories, inl
         portable, scripted, decisions = portable_rules(source)
         classic = f"mihomo-full/{tag}.list"
         rocket = f"shadowrocket/{tag}.list"
+        domainset = f"shadowrocket/domainset/{tag}.txt"
+        entries = sorted(domainset_entries(portable))
         artifacts[classic] = rule_text(source)
         artifacts[rocket] = rule_text(portable)
-        files = [classic, rocket]
+        artifacts[domainset] = "".join(f"{entry}\n" for entry in entries).encode("utf-8")
+        files = [classic, rocket, domainset]
         script = None
         if scripted and tag not in script_categories:
             manifest["new_script_categories"].append(tag)
@@ -313,13 +325,12 @@ def assemble(data, geoip, revision, selectors, overrides, script_categories, inl
             script = f"shadowrocket/regex/{tag}.js"
             artifacts[script] = shadowrocket_script(scripted)
             files.append(script)
-        if tag == "cn" and not scripted and all(kind in ("DOMAIN", "DOMAIN-SUFFIX") for kind, _ in portable):
-            compact = "shadowrocket/cn-domainset.txt"
-            artifacts[compact] = "".join(
+        if tag == "cn" and not scripted and all(kind in DOMAINSET_TYPES for kind, _ in portable):
+            artifacts[LEGACY_CN_DOMAINSET] = "".join(
                 ("." if kind == "DOMAIN-SUFFIX" else "") + value + "\n"
                 for kind, value in sorted(portable)
             ).encode()
-            files.append(compact)
+            files.append(LEGACY_CN_DOMAINSET)
         count = Counter(decision["status"] for decision in decisions)
         totals.update(count)
         manifest["categories"][tag] = {
@@ -327,6 +338,8 @@ def assemble(data, geoip, revision, selectors, overrides, script_categories, inl
             "portable_rule_count": len(portable),
             "clash_code": _shared_tag(tag),
             "shadowrocket_file": rocket,
+            "shadowrocket_domainset": domainset,
+            "shadowrocket_domainset_count": len(entries),
             "shadowrocket_script": script,
             "regexp": decisions,
             "files": files,
@@ -358,11 +371,29 @@ def write_output(output, artifacts):
         temporary.write_bytes(data)
         temporary.replace(target)
     for name in stale:
-        if not re.fullmatch(r"(?:mihomo-full|mihomo-portable|shadowrocket(?:/geoip|/regex|/inline)?)/[a-z0-9_!@-]+\.(?:list|txt|js)", name):
+        if not re.fullmatch(
+            r"(?:mihomo-full|mihomo-portable|shadowrocket(?:/geoip|/regex|/inline)?)/[a-z0-9_!@-]+\.(?:list|txt|js)"
+            r"|shadowrocket/domainset/[a-z0-9_!@-]+\.txt",
+            name,
+        ):
             continue
         target = output / name
         if target.resolve().is_relative_to(output_root):
             target.unlink(missing_ok=True)
+
+
+def validate_publication(artifacts, status):
+    if status["regexp_totals"]["unresolved"]:
+        for tag, category in status["categories"].items():
+            for rule in category["regexp"]:
+                if rule["status"] == "unresolved":
+                    print(f"{tag}: {rule['pattern']} ({rule['reason']})")
+        raise SystemExit("Publication requires full GeoSite regexp coverage.")
+    if status["new_script_categories"]:
+        names = ", ".join(status["new_script_categories"])
+        raise SystemExit(f"Refresh Shadowrocket profiles before adding script categories: {names}")
+    if not artifacts.get(LEGACY_CN_DOMAINSET):
+        raise SystemExit("Publication requires a complete CN DOMAIN-SET for the existing Shadowrocket URL.")
 
 
 def main():
@@ -371,7 +402,7 @@ def main():
     parser.add_argument("--snapshot", type=Path, help="Use a local GeoSite snapshot for verification")
     parser.add_argument("--geoip-snapshot", type=Path, help="Use a local GeoIP snapshot for the same revision")
     parser.add_argument("--output", type=Path, help="Output directory for the generated rules")
-    parser.add_argument("--require-complete", action="store_true", help="Require full regexp coverage before writing")
+    parser.add_argument("--require-complete", action="store_true", help="Check regexp coverage and the legacy CN URL before writing")
     args = parser.parse_args()
     if (args.snapshot or args.geoip_snapshot) and not args.revision:
         parser.error("local snapshots need their upstream --revision")
@@ -385,15 +416,8 @@ def main():
     artifacts, status = assemble(data, geoip, revision, selectors, overrides, script_categories, inline_regexp)
     print(f"{len(selectors)} categories at {revision}")
     print(json.dumps(status["regexp_totals"]))
-    if args.require_complete and status["regexp_totals"]["unresolved"]:
-        for tag, category in status["categories"].items():
-            for rule in category["regexp"]:
-                if rule["status"] == "unresolved":
-                    print(f"{tag}: {rule['pattern']} ({rule['reason']})")
-        raise SystemExit("Publication requires full GeoSite regexp coverage.")
-    if args.require_complete and status["new_script_categories"]:
-        names = ", ".join(status["new_script_categories"])
-        raise SystemExit(f"Refresh Shadowrocket profiles before adding script categories: {names}")
+    if args.require_complete:
+        validate_publication(artifacts, status)
     default_output = ROOT / ("rules" if args.require_complete else "preview")
     write_output(args.output or default_output, artifacts)
 
