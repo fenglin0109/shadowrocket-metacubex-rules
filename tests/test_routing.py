@@ -5,10 +5,9 @@ from sync_rules import public_inline_scripts
 
 
 class RoutingTests(unittest.TestCase):
-    def test_shared_rules_preserve_order_and_platform_exceptions(self):
+    def test_shadowrocket_rules_preserve_order_and_platform_exceptions(self):
         manifest = {
             "categories": {"test@cn": {
-                "clash_code": "shared-test-attr-cn",
                 "shadowrocket_file": "shadowrocket/test@cn.list",
                 "shadowrocket_script": "shadowrocket/regex/test@cn.js",
             }},
@@ -24,15 +23,14 @@ class RoutingTests(unittest.TestCase):
             "AND,((NETWORK,UDP),(DST-PORT,500-501)),DIRECT",
             "MATCH,DIRECT",
         ]
-        clash, iphone, scripts, local, exceptions = translate(source, manifest, "https://example.test")
-        self.assertEqual(clash, [*source[:3], "GEOSITE,shared-test-attr-cn,PROXY", *source[4:]])
+        iphone, scripts, local, exceptions = translate(source, manifest, "https://example.test")
         rule_lines = [rule for rule, _ in iphone]
         name = next(iter(local))
         self.assertEqual(rule_lines, [
             "DOMAIN,allowed.example,DIRECT",
             "RULE-SET,https://example.test/shadowrocket/geoip/private.list,DIRECT,no-resolve",
             "RULE-SET,https://example.test/shadowrocket/test%40cn.list,Clash_PROXY",
-            "SCRIPT,geosite-shared-test-attr-cn,Clash_PROXY",
+            "SCRIPT,geosite-test-attr-cn,Clash_PROXY",
             f"SCRIPT,{name},Apple_Intelligence",
             "AND,((PROTOCOL,UDP),(DST-PORT,500)),DIRECT",
             "AND,((PROTOCOL,UDP),(DST-PORT,501)),DIRECT",
@@ -56,9 +54,8 @@ class RoutingTests(unittest.TestCase):
         assets, paths = public_inline_scripts({"regions": expression})
         manifest = {"categories": {}, "geoip": {}, "inline_regexp": paths}
         rules = [f"DOMAIN-REGEX,{expression},DIRECT", "MATCH,REJECT"]
-        clash, iphone, scripts, local, _ = translate(rules, manifest, "https://example.test")
+        iphone, scripts, local, _ = translate(rules, manifest, "https://example.test")
         name, url = next(iter(scripts.items()))
-        self.assertEqual(clash, rules)
         self.assertEqual([row for row, _ in iphone], [f"SCRIPT,{name},DIRECT", "FINAL,REJECT"])
         self.assertEqual(url, "https://example.test/shadowrocket/inline/regions.js")
         self.assertIn(b'new RegExp(pattern, "i")', assets[paths[expression]])
