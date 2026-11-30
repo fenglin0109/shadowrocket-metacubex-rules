@@ -1,4 +1,4 @@
-"""Capture the ordered Clash routes and render two local candidate profiles."""
+"""Capture ordered Clash routes and render a local Shadowrocket profile."""
 
 import argparse
 import hashlib
@@ -25,7 +25,7 @@ def load_yaml(path):
         import yaml
     except ImportError as error:
         raise SystemExit("Install PyYAML for local profile rendering: python -m pip install PyYAML") from error
-    return yaml.safe_load(path.read_text(encoding="utf-8-sig")), yaml
+    return yaml.safe_load(path.read_text(encoding="utf-8-sig"))
 
 
 def read_routing(path):
@@ -36,7 +36,7 @@ def read_routing(path):
 
 
 def capture(source, output):
-    profile, _ = load_yaml(source)
+    profile = load_yaml(source)
     routes = profile.get("rules")
     if not isinstance(routes, list) or not routes or not all(isinstance(row, str) for row in routes):
         raise ValueError("Clash profile must contain a nonempty list of rules")
@@ -104,7 +104,7 @@ def translate(routes, manifest, dataset_url):
     categories = manifest["categories"]
     ip_categories = manifest["geoip"]
     inline_regexp = manifest.get("inline_regexp", {})
-    clash, iphone, scripts, local_scripts, exceptions = [], [], {}, {}, []
+    iphone, scripts, local_scripts, exceptions = [], {}, {}, []
     for number, rule in enumerate(routes, 1):
         try:
             kind, remainder = rule.split(",", 1)
@@ -120,13 +120,11 @@ def translate(routes, manifest, dataset_url):
             if kind == "MATCH" and number != len(routes):
                 raise ValueError("MATCH must be the last route")
             sr_policy = POLICY_NAMES.get(policy, policy)
-            mh_rule = rule
             if kind == "GEOSITE" and not options:
                 category = categories[value.lower()]
-                mh_rule = f"GEOSITE,{category['clash_code']},{policy}"
                 rows = [f"RULE-SET,{resource(dataset_url, category['shadowrocket_file'])}"]
                 if category["shadowrocket_script"]:
-                    name = "geosite-" + category["clash_code"]
+                    name = "geosite-" + value.lower().replace("@", "-attr-")
                     scripts[name] = resource(dataset_url, category["shadowrocket_script"])
                     rows.append(f"SCRIPT,{name}")
             elif kind == "GEOIP":
@@ -157,14 +155,13 @@ def translate(routes, manifest, dataset_url):
                 rows = [native]
             else:
                 raise ValueError(f"unsupported route type: {kind}")
-            clash.append(mh_rule)
             trailing = ",no-resolve" if options else ""
             iphone.extend((f"{row},{sr_policy}{trailing}", sr_policy) for row in rows)
         except (KeyError, ValueError) as error:
             raise ValueError(f"Ordered route {number}: {error}") from error
-    if not clash or not clash[-1].startswith("MATCH,"):
+    if not routes or not routes[-1].startswith("MATCH,"):
         raise ValueError("ordered list must end with MATCH")
-    return clash, iphone, scripts, local_scripts, exceptions
+    return iphone, scripts, local_scripts, exceptions
 
 
 def edit_shadowrocket(template, iphone, scripts, clash_proxy):
@@ -212,48 +209,22 @@ def edit_shadowrocket(template, iphone, scripts, clash_proxy):
     return template[:sections[0].start()] + "".join(f"[{name}]{body}" for name, body in parts.items())
 
 
-def edit_clash(template, yaml, routes, dataset):
-    root = {key.value: value for key, value in yaml.compose(template).value}
-    sequence = root["rules"]
-    if not isinstance(sequence, yaml.SequenceNode):
-        raise ValueError("Clash rules must be a YAML sequence")
-    if sequence.flow_style:
-        rule_text = json.dumps(routes, ensure_ascii=False)
-    else:
-        indent = " " * sequence.start_mark.column
-        rule_text = ("\n" + indent).join(f"- {json.dumps(rule, ensure_ascii=False)}" for rule in routes) + "\n"
-    urls = {key.value: value for key, value in root["geox-url"].value}
-    replacements = [(sequence, rule_text)]
-    for key, file in (("geosite", "shared-geosite.dat"), ("geoip", "geoip.dat")):
-        replacements.append((urls[key], json.dumps(resource(dataset, file))))
-    for node, replacement in sorted(replacements, key=lambda item: item[0].start_mark.index, reverse=True):
-        template = template[:node.start_mark.index] + replacement + template[node.end_mark.index:]
-    return template
-
-
 def render(args):
-    profile, yaml = load_yaml(args.clash)
+    profile = load_yaml(args.clash)
     template = args.shadowrocket.read_text(encoding="utf-8-sig")
     manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
     if manifest["regexp_totals"]["unresolved"]:
         raise ValueError("manifest has untranslated GeoSite patterns")
     dataset = base_url(args.base_url)
     routes = read_routing(args.routing)
-    clash, iphone, scripts, local_scripts, exceptions = translate(routes, manifest, dataset)
-    clash_config = edit_clash(args.clash.read_text(encoding="utf-8-sig"), yaml, clash, dataset)
-    profile["rules"] = clash
-    profile["geox-url"]["geosite"] = resource(dataset, "shared-geosite.dat")
-    profile["geox-url"]["geoip"] = resource(dataset, "geoip.dat")
-    if yaml.safe_load(clash_config) != profile:
-        raise ValueError("Clash rendering changed a setting outside the rule list and GeoData URLs")
+    iphone, scripts, local_scripts, exceptions = translate(routes, manifest, dataset)
     proxy_group = next(group for group in profile["proxy-groups"] if group["name"] == "PROXY")
     rocket_config = edit_shadowrocket(template, iphone, scripts, proxy_group["proxies"])
     if {args.clash.resolve(), args.shadowrocket.resolve(), args.routing.resolve()} & {
-        (args.output / name).resolve() for name in ("clash.yaml", "shadowrocket.conf", "route-audit.json")
+        (args.output / name).resolve() for name in ("shadowrocket.conf", "route-audit.json")
     }:
         raise ValueError("use a separate output directory for candidate profiles")
     args.output.mkdir(parents=True, exist_ok=True)
-    (args.output / "clash.yaml").write_text(clash_config, encoding="utf-8", newline="\n")
     (args.output / "shadowrocket.conf").write_text(rocket_config, encoding="utf-8", newline="\n")
     if local_scripts:
         (args.output / "scripts").mkdir(exist_ok=True)
@@ -261,7 +232,7 @@ def render(args):
             (args.output / "scripts" / f"{name}.js").write_bytes(script)
     report = {
         "revision": manifest["source"]["revision"],
-        "clash_routes": len(clash),
+        "clash_routes": len(routes),
         "shadowrocket_routes": len(iphone),
         "types_skipped_on_ios": dict(Counter(row["type"] for row in exceptions)),
         "ios_exceptions": exceptions,
@@ -278,7 +249,7 @@ def main():
     snapshot = operations.add_parser("capture", help="capture the routing order from the current Clash YAML")
     snapshot.add_argument("--clash", required=True, type=Path)
     snapshot.add_argument("--output", type=Path, default=ROOT / "local" / "routing.list")
-    candidate = operations.add_parser("render", help="generate local candidate profiles from the same route list")
+    candidate = operations.add_parser("render", help="generate a local Shadowrocket profile from the saved route list")
     candidate.add_argument("--clash", required=True, type=Path)
     candidate.add_argument("--shadowrocket", required=True, type=Path)
     candidate.add_argument("--base-url", required=True)

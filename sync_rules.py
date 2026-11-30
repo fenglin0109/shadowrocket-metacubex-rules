@@ -1,4 +1,4 @@
-"""Build matched Shadowrocket and Mihomo lists from one pinned MetaCubeX snapshot."""
+"""Build Shadowrocket rule sets from one pinned MetaCubeX snapshot."""
 
 import argparse
 import hashlib
@@ -93,49 +93,6 @@ def load_geosite(data, selectors):
         if not output[selector]:
             raise ValueError(f"missing or empty official category: {selector}")
     return output
-
-
-def _encode_varint(value):
-    result = bytearray()
-    while value > 127:
-        result.append((value & 127) | 128)
-        value >>= 7
-    result.append(value)
-    return bytes(result)
-
-
-def _blob(field, value):
-    return _encode_varint((field << 3) | 2) + _encode_varint(len(value)) + value
-
-
-def _domain_blob(kind, value):
-    return b"\x08" + _encode_varint(DOMAIN_TYPES.index(kind)) + _blob(2, value.encode())
-
-
-def _shared_tag(tag):
-    return "shared-" + tag.replace("@", "-attr-")
-
-
-def shared_geosite(data, categories):
-    # Keep all upstream codes for DNS/fake-IP options. The new codes are the
-    # exact, independently editable routing selections used on both clients.
-    upstream_labels = set(load_geosite_labels(data))
-    extra_groups = []
-    for tag, records in categories.items():
-        label = _shared_tag(tag).upper()
-        if label in upstream_labels:
-            raise ValueError(f"duplicate GeoSite code: {label}")
-        upstream_labels.add(label)
-        parts = [_blob(1, label.encode())]
-        parts.extend(_blob(2, _domain_blob(kind, value)) for kind, value in sorted(records))
-        extra_groups.append(_blob(1, b"".join(parts)))
-    return data + b"".join(extra_groups)
-
-
-def load_geosite_labels(data):
-    for number, group in _fields(data):
-        if number == 1:
-            yield next(value for field, value in _fields(group) if field == 1).decode().upper()
 
 
 def load_geoip(data):
@@ -287,15 +244,14 @@ def assemble(data, geoip, revision, selectors, overrides, script_categories, inl
         tag: override_rules(records, overrides.get(tag, {}))
         for tag, records in load_geosite(data, selectors).items()
     }
-    artifacts = {"geosite.dat": data, "shared-geosite.dat": shared_geosite(data, categories), "geoip.dat": geoip}
-    inline_files, inline_locations = public_inline_scripts(inline_regexp)
-    artifacts.update(inline_files)
+    artifacts, inline_locations = public_inline_scripts(inline_regexp)
     manifest = {
         "source": {
             "repository": f"https://github.com/{UPSTREAM}",
             "branch": UPSTREAM_BRANCH,
             "revision": revision,
             "sha256": sha256(data),
+            "geoip_sha256": sha256(geoip),
         },
         "categories": {},
         "geoip": {},
@@ -310,14 +266,12 @@ def assemble(data, geoip, revision, selectors, overrides, script_categories, inl
     totals = Counter()
     for tag, source in categories.items():
         portable, scripted, decisions = portable_rules(source)
-        classic = f"mihomo-full/{tag}.list"
         rocket = f"shadowrocket/{tag}.list"
         domainset = f"shadowrocket/domainset/{tag}.txt"
         entries = sorted(domainset_entries(portable))
-        artifacts[classic] = rule_text(source)
         artifacts[rocket] = rule_text(portable)
         artifacts[domainset] = "".join(f"{entry}\n" for entry in entries).encode("utf-8")
-        files = [classic, rocket, domainset]
+        files = [rocket, domainset]
         script = None
         if scripted and tag not in script_categories:
             manifest["new_script_categories"].append(tag)
@@ -336,7 +290,6 @@ def assemble(data, geoip, revision, selectors, overrides, script_categories, inl
         manifest["categories"][tag] = {
             "full_rule_count": len(source),
             "portable_rule_count": len(portable),
-            "clash_code": _shared_tag(tag),
             "shadowrocket_file": rocket,
             "shadowrocket_domainset": domainset,
             "shadowrocket_domainset_count": len(entries),
@@ -372,7 +325,8 @@ def write_output(output, artifacts):
         temporary.replace(target)
     for name in stale:
         if not re.fullmatch(
-            r"(?:mihomo-full|mihomo-portable|shadowrocket(?:/geoip|/regex|/inline)?)/[a-z0-9_!@-]+\.(?:list|txt|js)"
+            r"(?:geoip|geosite|shared-geosite)\.dat"
+            r"|(?:mihomo-full|mihomo-portable|shadowrocket(?:/geoip|/regex|/inline)?)/[a-z0-9_!@-]+\.(?:list|txt|js)"
             r"|shadowrocket/domainset/[a-z0-9_!@-]+\.txt",
             name,
         ):
