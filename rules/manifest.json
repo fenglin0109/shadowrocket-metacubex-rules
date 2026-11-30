@@ -11,6 +11,8 @@
       "portable_rule_count": 132,
       "clash_code": "shared-private",
       "shadowrocket_file": "shadowrocket/private.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/private.txt",
+      "shadowrocket_domainset_count": 132,
       "shadowrocket_script": "shadowrocket/regex/private.js",
       "regexp": [
         {
@@ -22,6 +24,7 @@
       "files": [
         "mihomo-full/private.list",
         "shadowrocket/private.list",
+        "shadowrocket/domainset/private.txt",
         "shadowrocket/regex/private.js"
       ]
     },
@@ -30,11 +33,14 @@
       "portable_rule_count": 22,
       "clash_code": "shared-httpdns",
       "shadowrocket_file": "shadowrocket/httpdns.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/httpdns.txt",
+      "shadowrocket_domainset_count": 22,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/httpdns.list",
-        "shadowrocket/httpdns.list"
+        "shadowrocket/httpdns.list",
+        "shadowrocket/domainset/httpdns.txt"
       ]
     },
     "win-update": {
@@ -42,11 +48,14 @@
       "portable_rule_count": 364,
       "clash_code": "shared-win-update",
       "shadowrocket_file": "shadowrocket/win-update.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/win-update.txt",
+      "shadowrocket_domainset_count": 364,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/win-update.list",
-        "shadowrocket/win-update.list"
+        "shadowrocket/win-update.list",
+        "shadowrocket/domainset/win-update.txt"
       ]
     },
     "steam@cn": {
@@ -54,11 +63,14 @@
       "portable_rule_count": 19,
       "clash_code": "shared-steam-attr-cn",
       "shadowrocket_file": "shadowrocket/steam@cn.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/steam@cn.txt",
+      "shadowrocket_domainset_count": 19,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/steam@cn.list",
-        "shadowrocket/steam@cn.list"
+        "shadowrocket/steam@cn.list",
+        "shadowrocket/domainset/steam@cn.txt"
       ]
     },
     "unitychina": {
@@ -66,11 +78,14 @@
       "portable_rule_count": 9,
       "clash_code": "shared-unitychina",
       "shadowrocket_file": "shadowrocket/unitychina.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/unitychina.txt",
+      "shadowrocket_domainset_count": 9,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/unitychina.list",
-        "shadowrocket/unitychina.list"
+        "shadowrocket/unitychina.list",
+        "shadowrocket/domainset/unitychina.txt"
       ]
     },
     "category-ai-!cn": {
@@ -78,6 +93,8 @@
       "portable_rule_count": 219,
       "clash_code": "shared-category-ai-!cn",
       "shadowrocket_file": "shadowrocket/category-ai-!cn.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/category-ai-!cn.txt",
+      "shadowrocket_domainset_count": 219,
       "shadowrocket_script": "shadowrocket/regex/category-ai-!cn.js",
       "regexp": [
         {
@@ -89,6 +106,7 @@
       "files": [
         "mihomo-full/category-ai-!cn.list",
         "shadowrocket/category-ai-!cn.list",
+        "shadowrocket/domainset/category-ai-!cn.txt",
         "shadowrocket/regex/category-ai-!cn.js"
       ]
     },
@@ -97,11 +115,14 @@
       "portable_rule_count": 7,
       "clash_code": "shared-notion",
       "shadowrocket_file": "shadowrocket/notion.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/notion.txt",
+      "shadowrocket_domainset_count": 7,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/notion.list",
-        "shadowrocket/notion.list"
+        "shadowrocket/notion.list",
+        "shadowrocket/domainset/notion.txt"
       ]
     },
     "youtube": {
@@ -109,11 +130,14 @@
       "portable_rule_count": 178,
       "clash_code": "shared-youtube",
       "shadowrocket_file": "shadowrocket/youtube.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/youtube.txt",
+      "shadowrocket_domainset_count": 178,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/youtube.list",
-        "shadowrocket/youtube.list"
+        "shadowrocket/youtube.list",
+        "shadowrocket/domainset/youtube.txt"
       ]
     },
     "biliintl": {
@@ -121,11 +145,14 @@
       "portable_rule_count": 11,
       "clash_code": "shared-biliintl",
       "shadowrocket_file": "shadowrocket/biliintl.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/biliintl.txt",
+      "shadowrocket_domainset_count": 11,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/biliintl.list",
-        "shadowrocket/biliintl.list"
+        "shadowrocket/biliintl.list",
+        "shadowrocket/domainset/biliintl.txt"
       ]
     },
     "bing": {
@@ -133,11 +160,14 @@
       "portable_rule_count": 41,
       "clash_code": "shared-bing",
       "shadowrocket_file": "shadowrocket/bing.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/bing.txt",
+      "shadowrocket_domainset_count": 41,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/bing.list",
-        "shadowrocket/bing.list"
+        "shadowrocket/bing.list",
+        "shadowrocket/domainset/bing.txt"
       ]
     },
     "google": {
@@ -145,6 +175,8 @@
       "portable_rule_count": 1079,
       "clash_code": "shared-google",
       "shadowrocket_file": "shadowrocket/google.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/google.txt",
+      "shadowrocket_domainset_count": 1079,
       "shadowrocket_script": null,
       "regexp": [
         {
@@ -160,7 +192,8 @@
       ],
       "files": [
         "mihomo-full/google.list",
-        "shadowrocket/google.list"
+        "shadowrocket/google.list",
+        "shadowrocket/domainset/google.txt"
       ]
     },
     "telegram": {
@@ -168,11 +201,14 @@
       "portable_rule_count": 21,
       "clash_code": "shared-telegram",
       "shadowrocket_file": "shadowrocket/telegram.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/telegram.txt",
+      "shadowrocket_domainset_count": 21,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/telegram.list",
-        "shadowrocket/telegram.list"
+        "shadowrocket/telegram.list",
+        "shadowrocket/domainset/telegram.txt"
       ]
     },
     "twitter": {
@@ -180,11 +216,14 @@
       "portable_rule_count": 24,
       "clash_code": "shared-twitter",
       "shadowrocket_file": "shadowrocket/twitter.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/twitter.txt",
+      "shadowrocket_domainset_count": 24,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/twitter.list",
-        "shadowrocket/twitter.list"
+        "shadowrocket/twitter.list",
+        "shadowrocket/domainset/twitter.txt"
       ]
     },
     "facebook": {
@@ -192,11 +231,14 @@
       "portable_rule_count": 397,
       "clash_code": "shared-facebook",
       "shadowrocket_file": "shadowrocket/facebook.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/facebook.txt",
+      "shadowrocket_domainset_count": 397,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/facebook.list",
-        "shadowrocket/facebook.list"
+        "shadowrocket/facebook.list",
+        "shadowrocket/domainset/facebook.txt"
       ]
     },
     "instagram": {
@@ -204,11 +246,14 @@
       "portable_rule_count": 74,
       "clash_code": "shared-instagram",
       "shadowrocket_file": "shadowrocket/instagram.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/instagram.txt",
+      "shadowrocket_domainset_count": 74,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/instagram.list",
-        "shadowrocket/instagram.list"
+        "shadowrocket/instagram.list",
+        "shadowrocket/domainset/instagram.txt"
       ]
     },
     "threads": {
@@ -216,11 +261,14 @@
       "portable_rule_count": 2,
       "clash_code": "shared-threads",
       "shadowrocket_file": "shadowrocket/threads.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/threads.txt",
+      "shadowrocket_domainset_count": 2,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/threads.list",
-        "shadowrocket/threads.list"
+        "shadowrocket/threads.list",
+        "shadowrocket/domainset/threads.txt"
       ]
     },
     "whatsapp": {
@@ -228,11 +276,14 @@
       "portable_rule_count": 11,
       "clash_code": "shared-whatsapp",
       "shadowrocket_file": "shadowrocket/whatsapp.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/whatsapp.txt",
+      "shadowrocket_domainset_count": 11,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/whatsapp.list",
-        "shadowrocket/whatsapp.list"
+        "shadowrocket/whatsapp.list",
+        "shadowrocket/domainset/whatsapp.txt"
       ]
     },
     "discord": {
@@ -240,11 +291,14 @@
       "portable_rule_count": 28,
       "clash_code": "shared-discord",
       "shadowrocket_file": "shadowrocket/discord.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/discord.txt",
+      "shadowrocket_domainset_count": 28,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/discord.list",
-        "shadowrocket/discord.list"
+        "shadowrocket/discord.list",
+        "shadowrocket/domainset/discord.txt"
       ]
     },
     "reddit": {
@@ -252,11 +306,14 @@
       "portable_rule_count": 12,
       "clash_code": "shared-reddit",
       "shadowrocket_file": "shadowrocket/reddit.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/reddit.txt",
+      "shadowrocket_domainset_count": 12,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/reddit.list",
-        "shadowrocket/reddit.list"
+        "shadowrocket/reddit.list",
+        "shadowrocket/domainset/reddit.txt"
       ]
     },
     "linkedin": {
@@ -264,11 +321,14 @@
       "portable_rule_count": 12,
       "clash_code": "shared-linkedin",
       "shadowrocket_file": "shadowrocket/linkedin.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/linkedin.txt",
+      "shadowrocket_domainset_count": 12,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/linkedin.list",
-        "shadowrocket/linkedin.list"
+        "shadowrocket/linkedin.list",
+        "shadowrocket/domainset/linkedin.txt"
       ]
     },
     "snap": {
@@ -276,11 +336,14 @@
       "portable_rule_count": 9,
       "clash_code": "shared-snap",
       "shadowrocket_file": "shadowrocket/snap.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/snap.txt",
+      "shadowrocket_domainset_count": 9,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/snap.list",
-        "shadowrocket/snap.list"
+        "shadowrocket/snap.list",
+        "shadowrocket/domainset/snap.txt"
       ]
     },
     "pinterest": {
@@ -288,11 +351,14 @@
       "portable_rule_count": 52,
       "clash_code": "shared-pinterest",
       "shadowrocket_file": "shadowrocket/pinterest.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/pinterest.txt",
+      "shadowrocket_domainset_count": 52,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/pinterest.list",
-        "shadowrocket/pinterest.list"
+        "shadowrocket/pinterest.list",
+        "shadowrocket/domainset/pinterest.txt"
       ]
     },
     "tumblr": {
@@ -300,11 +366,14 @@
       "portable_rule_count": 1,
       "clash_code": "shared-tumblr",
       "shadowrocket_file": "shadowrocket/tumblr.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/tumblr.txt",
+      "shadowrocket_domainset_count": 1,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/tumblr.list",
-        "shadowrocket/tumblr.list"
+        "shadowrocket/tumblr.list",
+        "shadowrocket/domainset/tumblr.txt"
       ]
     },
     "quora": {
@@ -312,11 +381,14 @@
       "portable_rule_count": 6,
       "clash_code": "shared-quora",
       "shadowrocket_file": "shadowrocket/quora.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/quora.txt",
+      "shadowrocket_domainset_count": 6,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/quora.list",
-        "shadowrocket/quora.list"
+        "shadowrocket/quora.list",
+        "shadowrocket/domainset/quora.txt"
       ]
     },
     "github": {
@@ -324,11 +396,14 @@
       "portable_rule_count": 66,
       "clash_code": "shared-github",
       "shadowrocket_file": "shadowrocket/github.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/github.txt",
+      "shadowrocket_domainset_count": 66,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/github.list",
-        "shadowrocket/github.list"
+        "shadowrocket/github.list",
+        "shadowrocket/domainset/github.txt"
       ]
     },
     "gitlab": {
@@ -336,23 +411,29 @@
       "portable_rule_count": 5,
       "clash_code": "shared-gitlab",
       "shadowrocket_file": "shadowrocket/gitlab.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/gitlab.txt",
+      "shadowrocket_domainset_count": 5,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/gitlab.list",
-        "shadowrocket/gitlab.list"
+        "shadowrocket/gitlab.list",
+        "shadowrocket/domainset/gitlab.txt"
       ]
     },
     "onedrive": {
-      "full_rule_count": 19,
-      "portable_rule_count": 19,
+      "full_rule_count": 18,
+      "portable_rule_count": 18,
       "clash_code": "shared-onedrive",
       "shadowrocket_file": "shadowrocket/onedrive.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/onedrive.txt",
+      "shadowrocket_domainset_count": 15,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/onedrive.list",
-        "shadowrocket/onedrive.list"
+        "shadowrocket/onedrive.list",
+        "shadowrocket/domainset/onedrive.txt"
       ]
     },
     "teamviewer": {
@@ -360,11 +441,14 @@
       "portable_rule_count": 5,
       "clash_code": "shared-teamviewer",
       "shadowrocket_file": "shadowrocket/teamviewer.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/teamviewer.txt",
+      "shadowrocket_domainset_count": 5,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/teamviewer.list",
-        "shadowrocket/teamviewer.list"
+        "shadowrocket/teamviewer.list",
+        "shadowrocket/domainset/teamviewer.txt"
       ]
     },
     "microsoft@cn": {
@@ -372,11 +456,14 @@
       "portable_rule_count": 189,
       "clash_code": "shared-microsoft-attr-cn",
       "shadowrocket_file": "shadowrocket/microsoft@cn.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/microsoft@cn.txt",
+      "shadowrocket_domainset_count": 189,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/microsoft@cn.list",
-        "shadowrocket/microsoft@cn.list"
+        "shadowrocket/microsoft@cn.list",
+        "shadowrocket/domainset/microsoft@cn.txt"
       ]
     },
     "xbox": {
@@ -384,11 +471,14 @@
       "portable_rule_count": 42,
       "clash_code": "shared-xbox",
       "shadowrocket_file": "shadowrocket/xbox.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/xbox.txt",
+      "shadowrocket_domainset_count": 42,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/xbox.list",
-        "shadowrocket/xbox.list"
+        "shadowrocket/xbox.list",
+        "shadowrocket/domainset/xbox.txt"
       ]
     },
     "microsoft": {
@@ -396,11 +486,14 @@
       "portable_rule_count": 761,
       "clash_code": "shared-microsoft",
       "shadowrocket_file": "shadowrocket/microsoft.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/microsoft.txt",
+      "shadowrocket_domainset_count": 758,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/microsoft.list",
-        "shadowrocket/microsoft.list"
+        "shadowrocket/microsoft.list",
+        "shadowrocket/domainset/microsoft.txt"
       ]
     },
     "apple-intelligence": {
@@ -408,23 +501,29 @@
       "portable_rule_count": 5,
       "clash_code": "shared-apple-intelligence",
       "shadowrocket_file": "shadowrocket/apple-intelligence.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/apple-intelligence.txt",
+      "shadowrocket_domainset_count": 5,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/apple-intelligence.list",
-        "shadowrocket/apple-intelligence.list"
+        "shadowrocket/apple-intelligence.list",
+        "shadowrocket/domainset/apple-intelligence.txt"
       ]
     },
     "apple-cn": {
-      "full_rule_count": 165,
-      "portable_rule_count": 165,
+      "full_rule_count": 166,
+      "portable_rule_count": 166,
       "clash_code": "shared-apple-cn",
       "shadowrocket_file": "shadowrocket/apple-cn.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/apple-cn.txt",
+      "shadowrocket_domainset_count": 166,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/apple-cn.list",
-        "shadowrocket/apple-cn.list"
+        "shadowrocket/apple-cn.list",
+        "shadowrocket/domainset/apple-cn.txt"
       ]
     },
     "apple": {
@@ -432,11 +531,14 @@
       "portable_rule_count": 1666,
       "clash_code": "shared-apple",
       "shadowrocket_file": "shadowrocket/apple.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/apple.txt",
+      "shadowrocket_domainset_count": 1666,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/apple.list",
-        "shadowrocket/apple.list"
+        "shadowrocket/apple.list",
+        "shadowrocket/domainset/apple.txt"
       ]
     },
     "netflix": {
@@ -444,6 +546,8 @@
       "portable_rule_count": 32,
       "clash_code": "shared-netflix",
       "shadowrocket_file": "shadowrocket/netflix.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/netflix.txt",
+      "shadowrocket_domainset_count": 24,
       "shadowrocket_script": null,
       "regexp": [
         {
@@ -469,7 +573,8 @@
       ],
       "files": [
         "mihomo-full/netflix.list",
-        "shadowrocket/netflix.list"
+        "shadowrocket/netflix.list",
+        "shadowrocket/domainset/netflix.txt"
       ]
     },
     "disney": {
@@ -477,6 +582,8 @@
       "portable_rule_count": 232,
       "clash_code": "shared-disney",
       "shadowrocket_file": "shadowrocket/disney.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/disney.txt",
+      "shadowrocket_domainset_count": 232,
       "shadowrocket_script": null,
       "regexp": [
         {
@@ -487,7 +594,8 @@
       ],
       "files": [
         "mihomo-full/disney.list",
-        "shadowrocket/disney.list"
+        "shadowrocket/disney.list",
+        "shadowrocket/domainset/disney.txt"
       ]
     },
     "hbo": {
@@ -495,11 +603,14 @@
       "portable_rule_count": 65,
       "clash_code": "shared-hbo",
       "shadowrocket_file": "shadowrocket/hbo.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/hbo.txt",
+      "shadowrocket_domainset_count": 65,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/hbo.list",
-        "shadowrocket/hbo.list"
+        "shadowrocket/hbo.list",
+        "shadowrocket/domainset/hbo.txt"
       ]
     },
     "hulu": {
@@ -507,11 +618,14 @@
       "portable_rule_count": 48,
       "clash_code": "shared-hulu",
       "shadowrocket_file": "shadowrocket/hulu.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/hulu.txt",
+      "shadowrocket_domainset_count": 48,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/hulu.list",
-        "shadowrocket/hulu.list"
+        "shadowrocket/hulu.list",
+        "shadowrocket/domainset/hulu.txt"
       ]
     },
     "primevideo": {
@@ -519,11 +633,14 @@
       "portable_rule_count": 24,
       "clash_code": "shared-primevideo",
       "shadowrocket_file": "shadowrocket/primevideo.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/primevideo.txt",
+      "shadowrocket_domainset_count": 24,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/primevideo.list",
-        "shadowrocket/primevideo.list"
+        "shadowrocket/primevideo.list",
+        "shadowrocket/domainset/primevideo.txt"
       ]
     },
     "twitch": {
@@ -531,11 +648,14 @@
       "portable_rule_count": 35,
       "clash_code": "shared-twitch",
       "shadowrocket_file": "shadowrocket/twitch.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/twitch.txt",
+      "shadowrocket_domainset_count": 35,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/twitch.list",
-        "shadowrocket/twitch.list"
+        "shadowrocket/twitch.list",
+        "shadowrocket/domainset/twitch.txt"
       ]
     },
     "spotify": {
@@ -543,11 +663,14 @@
       "portable_rule_count": 28,
       "clash_code": "shared-spotify",
       "shadowrocket_file": "shadowrocket/spotify.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/spotify.txt",
+      "shadowrocket_domainset_count": 28,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/spotify.list",
-        "shadowrocket/spotify.list"
+        "shadowrocket/spotify.list",
+        "shadowrocket/domainset/spotify.txt"
       ]
     },
     "steam": {
@@ -555,11 +678,14 @@
       "portable_rule_count": 61,
       "clash_code": "shared-steam",
       "shadowrocket_file": "shadowrocket/steam.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/steam.txt",
+      "shadowrocket_domainset_count": 61,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/steam.list",
-        "shadowrocket/steam.list"
+        "shadowrocket/steam.list",
+        "shadowrocket/domainset/steam.txt"
       ]
     },
     "ea": {
@@ -567,11 +693,14 @@
       "portable_rule_count": 165,
       "clash_code": "shared-ea",
       "shadowrocket_file": "shadowrocket/ea.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/ea.txt",
+      "shadowrocket_domainset_count": 165,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/ea.list",
-        "shadowrocket/ea.list"
+        "shadowrocket/ea.list",
+        "shadowrocket/domainset/ea.txt"
       ]
     },
     "ubisoft": {
@@ -579,11 +708,14 @@
       "portable_rule_count": 31,
       "clash_code": "shared-ubisoft",
       "shadowrocket_file": "shadowrocket/ubisoft.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/ubisoft.txt",
+      "shadowrocket_domainset_count": 31,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/ubisoft.list",
-        "shadowrocket/ubisoft.list"
+        "shadowrocket/ubisoft.list",
+        "shadowrocket/domainset/ubisoft.txt"
       ]
     },
     "blizzard": {
@@ -591,11 +723,14 @@
       "portable_rule_count": 25,
       "clash_code": "shared-blizzard",
       "shadowrocket_file": "shadowrocket/blizzard.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/blizzard.txt",
+      "shadowrocket_domainset_count": 25,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/blizzard.list",
-        "shadowrocket/blizzard.list"
+        "shadowrocket/blizzard.list",
+        "shadowrocket/domainset/blizzard.txt"
       ]
     },
     "playstation": {
@@ -603,11 +738,14 @@
       "portable_rule_count": 5,
       "clash_code": "shared-playstation",
       "shadowrocket_file": "shadowrocket/playstation.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/playstation.txt",
+      "shadowrocket_domainset_count": 5,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/playstation.list",
-        "shadowrocket/playstation.list"
+        "shadowrocket/playstation.list",
+        "shadowrocket/domainset/playstation.txt"
       ]
     },
     "nintendo": {
@@ -615,11 +753,14 @@
       "portable_rule_count": 124,
       "clash_code": "shared-nintendo",
       "shadowrocket_file": "shadowrocket/nintendo.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/nintendo.txt",
+      "shadowrocket_domainset_count": 124,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/nintendo.list",
-        "shadowrocket/nintendo.list"
+        "shadowrocket/nintendo.list",
+        "shadowrocket/domainset/nintendo.txt"
       ]
     },
     "riot": {
@@ -627,11 +768,14 @@
       "portable_rule_count": 54,
       "clash_code": "shared-riot",
       "shadowrocket_file": "shadowrocket/riot.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/riot.txt",
+      "shadowrocket_domainset_count": 54,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/riot.list",
-        "shadowrocket/riot.list"
+        "shadowrocket/riot.list",
+        "shadowrocket/domainset/riot.txt"
       ]
     },
     "roblox": {
@@ -639,11 +783,14 @@
       "portable_rule_count": 51,
       "clash_code": "shared-roblox",
       "shadowrocket_file": "shadowrocket/roblox.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/roblox.txt",
+      "shadowrocket_domainset_count": 51,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/roblox.list",
-        "shadowrocket/roblox.list"
+        "shadowrocket/roblox.list",
+        "shadowrocket/domainset/roblox.txt"
       ]
     },
     "paypal": {
@@ -651,11 +798,14 @@
       "portable_rule_count": 245,
       "clash_code": "shared-paypal",
       "shadowrocket_file": "shadowrocket/paypal.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/paypal.txt",
+      "shadowrocket_domainset_count": 245,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/paypal.list",
-        "shadowrocket/paypal.list"
+        "shadowrocket/paypal.list",
+        "shadowrocket/domainset/paypal.txt"
       ]
     },
     "amazon@cn": {
@@ -663,6 +813,8 @@
       "portable_rule_count": 605,
       "clash_code": "shared-amazon-attr-cn",
       "shadowrocket_file": "shadowrocket/amazon@cn.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/amazon@cn.txt",
+      "shadowrocket_domainset_count": 55,
       "shadowrocket_script": null,
       "regexp": [
         {
@@ -678,7 +830,8 @@
       ],
       "files": [
         "mihomo-full/amazon@cn.list",
-        "shadowrocket/amazon@cn.list"
+        "shadowrocket/amazon@cn.list",
+        "shadowrocket/domainset/amazon@cn.txt"
       ]
     },
     "amazon": {
@@ -686,6 +839,8 @@
       "portable_rule_count": 1197,
       "clash_code": "shared-amazon",
       "shadowrocket_file": "shadowrocket/amazon.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/amazon.txt",
+      "shadowrocket_domainset_count": 247,
       "shadowrocket_script": null,
       "regexp": [
         {
@@ -706,7 +861,8 @@
       ],
       "files": [
         "mihomo-full/amazon.list",
-        "shadowrocket/amazon.list"
+        "shadowrocket/amazon.list",
+        "shadowrocket/domainset/amazon.txt"
       ]
     },
     "ebay": {
@@ -714,11 +870,14 @@
       "portable_rule_count": 363,
       "clash_code": "shared-ebay",
       "shadowrocket_file": "shadowrocket/ebay.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/ebay.txt",
+      "shadowrocket_domainset_count": 363,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/ebay.list",
-        "shadowrocket/ebay.list"
+        "shadowrocket/ebay.list",
+        "shadowrocket/domainset/ebay.txt"
       ]
     },
     "stripe": {
@@ -726,11 +885,14 @@
       "portable_rule_count": 8,
       "clash_code": "shared-stripe",
       "shadowrocket_file": "shadowrocket/stripe.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/stripe.txt",
+      "shadowrocket_domainset_count": 8,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/stripe.list",
-        "shadowrocket/stripe.list"
+        "shadowrocket/stripe.list",
+        "shadowrocket/domainset/stripe.txt"
       ]
     },
     "shopify": {
@@ -738,11 +900,14 @@
       "portable_rule_count": 8,
       "clash_code": "shared-shopify",
       "shadowrocket_file": "shadowrocket/shopify.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/shopify.txt",
+      "shadowrocket_domainset_count": 8,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/shopify.list",
-        "shadowrocket/shopify.list"
+        "shadowrocket/shopify.list",
+        "shadowrocket/domainset/shopify.txt"
       ]
     },
     "tiktok": {
@@ -750,11 +915,14 @@
       "portable_rule_count": 40,
       "clash_code": "shared-tiktok",
       "shadowrocket_file": "shadowrocket/tiktok.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/tiktok.txt",
+      "shadowrocket_domainset_count": 40,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/tiktok.list",
-        "shadowrocket/tiktok.list"
+        "shadowrocket/tiktok.list",
+        "shadowrocket/domainset/tiktok.txt"
       ]
     },
     "epicgames": {
@@ -762,6 +930,8 @@
       "portable_rule_count": 40,
       "clash_code": "shared-epicgames",
       "shadowrocket_file": "shadowrocket/epicgames.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/epicgames.txt",
+      "shadowrocket_domainset_count": 40,
       "shadowrocket_script": "shadowrocket/regex/epicgames.js",
       "regexp": [
         {
@@ -783,6 +953,7 @@
       "files": [
         "mihomo-full/epicgames.list",
         "shadowrocket/epicgames.list",
+        "shadowrocket/domainset/epicgames.txt",
         "shadowrocket/regex/epicgames.js"
       ]
     },
@@ -791,11 +962,14 @@
       "portable_rule_count": 260,
       "clash_code": "shared-adobe",
       "shadowrocket_file": "shadowrocket/adobe.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/adobe.txt",
+      "shadowrocket_domainset_count": 260,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/adobe.list",
-        "shadowrocket/adobe.list"
+        "shadowrocket/adobe.list",
+        "shadowrocket/domainset/adobe.txt"
       ]
     },
     "unity": {
@@ -803,11 +977,14 @@
       "portable_rule_count": 11,
       "clash_code": "shared-unity",
       "shadowrocket_file": "shadowrocket/unity.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/unity.txt",
+      "shadowrocket_domainset_count": 11,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/unity.list",
-        "shadowrocket/unity.list"
+        "shadowrocket/unity.list",
+        "shadowrocket/domainset/unity.txt"
       ]
     },
     "cn": {
@@ -815,11 +992,14 @@
       "portable_rule_count": 110177,
       "clash_code": "shared-cn",
       "shadowrocket_file": "shadowrocket/cn.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/cn.txt",
+      "shadowrocket_domainset_count": 110177,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/cn.list",
         "shadowrocket/cn.list",
+        "shadowrocket/domainset/cn.txt",
         "shadowrocket/cn-domainset.txt"
       ]
     },
@@ -828,11 +1008,14 @@
       "portable_rule_count": 4465,
       "clash_code": "shared-gfw",
       "shadowrocket_file": "shadowrocket/gfw.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/gfw.txt",
+      "shadowrocket_domainset_count": 4465,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
         "mihomo-full/gfw.list",
-        "shadowrocket/gfw.list"
+        "shadowrocket/gfw.list",
+        "shadowrocket/domainset/gfw.txt"
       ]
     },
     "geolocation-!cn": {
@@ -840,6 +1023,8 @@
       "portable_rule_count": 37341,
       "clash_code": "shared-geolocation-!cn",
       "shadowrocket_file": "shadowrocket/geolocation-!cn.list",
+      "shadowrocket_domainset": "shadowrocket/domainset/geolocation-!cn.txt",
+      "shadowrocket_domainset_count": 36937,
       "shadowrocket_script": "shadowrocket/regex/geolocation-!cn.js",
       "regexp": [
         {
@@ -1601,6 +1786,7 @@
       "files": [
         "mihomo-full/geolocation-!cn.list",
         "shadowrocket/geolocation-!cn.list",
+        "shadowrocket/domainset/geolocation-!cn.txt",
         "shadowrocket/regex/geolocation-!cn.js"
       ]
     }
@@ -1633,8 +1819,8 @@
       "sha256": "946ca255ef542eeeb99eb9b5215a51a73b20007b3780b5bd8defac97a1bad0d2"
     },
     "shared-geosite.dat": {
-      "bytes": 7112911,
-      "sha256": "331370d9aaf262b6cb64b7d8eceaeee96506d4dd73a7bf9c384420ece77f5221"
+      "bytes": 7112912,
+      "sha256": "b32ee8bbb0d919b56f6aa2cfa0fc002157002ca2f090463aae7f632844a6e654"
     },
     "geoip.dat": {
       "bytes": 16676025,
@@ -1668,6 +1854,10 @@
       "bytes": 4256,
       "sha256": "0a12195dca956080fae8d577186a5760887fda60fdc3f6a08238cd68a32c8045"
     },
+    "shadowrocket/domainset/private.txt": {
+      "bytes": 2624,
+      "sha256": "f306db4efbe092e5c69c76386f5d857b50679770e7be241a5b26e2f3fddaad49"
+    },
     "shadowrocket/regex/private.js": {
       "bytes": 465,
       "sha256": "7cdd431c8e8be361cdeb90cb7263fae9519099f742b16dfb0852dbeb19340e4b"
@@ -1680,6 +1870,10 @@
       "bytes": 640,
       "sha256": "42942b593025c3d638ba25faa673537e2892b4c3de96ce353bf4f11d5fc06f32"
     },
+    "shadowrocket/domainset/httpdns.txt": {
+      "bytes": 462,
+      "sha256": "5fc45172368320d332116774fa5ed465a2525cad6ef91116cbf164ff0143e683"
+    },
     "mihomo-full/win-update.list": {
       "bytes": 16880,
       "sha256": "650bae988cd1cbc980b57793107d91315af8a491c9bebe4470e9ee0e937c2561"
@@ -1687,6 +1881,10 @@
     "shadowrocket/win-update.list": {
       "bytes": 16880,
       "sha256": "650bae988cd1cbc980b57793107d91315af8a491c9bebe4470e9ee0e937c2561"
+    },
+    "shadowrocket/domainset/win-update.txt": {
+      "bytes": 12148,
+      "sha256": "2e47cdf93de98449584771ac6ee745456a85989b44898b5224fd431cdb345b9f"
     },
     "mihomo-full/steam@cn.list": {
       "bytes": 621,
@@ -1696,6 +1894,10 @@
       "bytes": 621,
       "sha256": "58362b9bcaebe92b8ad9ffcb6da5f3399d3b17cfde52eb104b14fe861d61a3c4"
     },
+    "shadowrocket/domainset/steam@cn.txt": {
+      "bytes": 392,
+      "sha256": "ca908bd35f6277b1b3f2afa1715b854137bcacf6b6b9a15af7a532d58339cb36"
+    },
     "mihomo-full/unitychina.list": {
       "bytes": 280,
       "sha256": "42cb11b647aee7b24eca371b079238d6dd4867ececd4018969b3b85014cc5cc3"
@@ -1704,6 +1906,10 @@
       "bytes": 280,
       "sha256": "42cb11b647aee7b24eca371b079238d6dd4867ececd4018969b3b85014cc5cc3"
     },
+    "shadowrocket/domainset/unitychina.txt": {
+      "bytes": 163,
+      "sha256": "c02f6bb44767fd2fa2a9aaa9255bdde82700bfe30db4059d86efdf3d0b787cac"
+    },
     "mihomo-full/category-ai-!cn.list": {
       "bytes": 6776,
       "sha256": "4752c6028e4be6bdb958f3f837d98b04281710a13f174c0eefb8458af023b612"
@@ -1711,6 +1917,10 @@
     "shadowrocket/category-ai-!cn.list": {
       "bytes": 6705,
       "sha256": "9045b756bd9ccff8bf7704eb6d7dd984318950cdcfd9f8338adf737df9d5a51a"
+    },
+    "shadowrocket/domainset/category-ai-!cn.txt": {
+      "bytes": 4080,
+      "sha256": "e26a81ac0b5db5277a4b56c8adb1fc482cd2779e1f225e80977dd013836c9491"
     },
     "shadowrocket/regex/category-ai-!cn.js": {
       "bytes": 494,
@@ -1724,6 +1934,10 @@
       "bytes": 200,
       "sha256": "c0a7ef5ec0e6b6471d59eeb720e712731b0e3a56dbd6d3ea700c449bf66a408f"
     },
+    "shadowrocket/domainset/notion.txt": {
+      "bytes": 109,
+      "sha256": "4866c126e5cc662032ae06dfb12e6041ce7b80f074bd9c7bac6497c9e8ce3fce"
+    },
     "mihomo-full/youtube.list": {
       "bytes": 4875,
       "sha256": "b1b22969700b54f84e8c4717cbae5b29bf601990fc4286424fc11b57099abcb6"
@@ -1731,6 +1945,10 @@
     "shadowrocket/youtube.list": {
       "bytes": 4875,
       "sha256": "b1b22969700b54f84e8c4717cbae5b29bf601990fc4286424fc11b57099abcb6"
+    },
+    "shadowrocket/domainset/youtube.txt": {
+      "bytes": 2567,
+      "sha256": "1ecef9341e47797ee33f319f6d84b101b211461295fc64c8ee39f1702ded2127"
     },
     "mihomo-full/biliintl.list": {
       "bytes": 443,
@@ -1740,6 +1958,10 @@
       "bytes": 443,
       "sha256": "3bbafd0293b9ba7ac92d7f2a23497ec41d693060c2b7dd960c54aa60d467fa39"
     },
+    "shadowrocket/domainset/biliintl.txt": {
+      "bytes": 300,
+      "sha256": "3465ff4113034e0e5570cfcc7fba98ad29181336365bd95126fab52b104af64a"
+    },
     "mihomo-full/bing.list": {
       "bytes": 1272,
       "sha256": "1c150306d7bc55124eead3b768260769a534fe2e67b6a782c531ec6758856c4b"
@@ -1747,6 +1969,10 @@
     "shadowrocket/bing.list": {
       "bytes": 1272,
       "sha256": "1c150306d7bc55124eead3b768260769a534fe2e67b6a782c531ec6758856c4b"
+    },
+    "shadowrocket/domainset/bing.txt": {
+      "bytes": 751,
+      "sha256": "ba8b2176d207c0a20dccd83d3e7f79eb2e1bbd0d890dfc5f99da6ca1bd924953"
     },
     "mihomo-full/google.list": {
       "bytes": 30386,
@@ -1756,6 +1982,10 @@
       "bytes": 30240,
       "sha256": "5d37d4fe898ab0670abfd3d4ece68cca4fb1e728bcfb5ccada04d67b8b58f6c0"
     },
+    "shadowrocket/domainset/google.txt": {
+      "bytes": 17647,
+      "sha256": "638951745bcf1d2f1e59475e8d05f0ce13705cb9004586632508a978935c6624"
+    },
     "mihomo-full/telegram.list": {
       "bytes": 546,
       "sha256": "a1a39e45b89ce8da3def2ed862bdeef0fa67acb9ca50ea3cb017b9a2dd4623d8"
@@ -1763,6 +1993,10 @@
     "shadowrocket/telegram.list": {
       "bytes": 546,
       "sha256": "a1a39e45b89ce8da3def2ed862bdeef0fa67acb9ca50ea3cb017b9a2dd4623d8"
+    },
+    "shadowrocket/domainset/telegram.txt": {
+      "bytes": 273,
+      "sha256": "a8a5e0d2e3ae07044550539e5bd9bd6f76d3adc50cb789f8f9816706af276fdd"
     },
     "mihomo-full/twitter.list": {
       "bytes": 658,
@@ -1772,6 +2006,10 @@
       "bytes": 658,
       "sha256": "3a8a69c29e77f91252470b03857d9c6e8e8fd038b8985e07330e8705a15866ef"
     },
+    "shadowrocket/domainset/twitter.txt": {
+      "bytes": 346,
+      "sha256": "d72fac630823c8e4cef7bc23fd92d9403c65f845618b53b2d56a50a41b069418"
+    },
     "mihomo-full/facebook.list": {
       "bytes": 11892,
       "sha256": "1928c4fdc7b83386e15bca42bc7fa96dd39c26b72f4f0ffe1bf4f1a14a1b582d"
@@ -1779,6 +2017,10 @@
     "shadowrocket/facebook.list": {
       "bytes": 11892,
       "sha256": "1928c4fdc7b83386e15bca42bc7fa96dd39c26b72f4f0ffe1bf4f1a14a1b582d"
+    },
+    "shadowrocket/domainset/facebook.txt": {
+      "bytes": 6737,
+      "sha256": "87f679cde810710ba0a7246637487bb1ab13a2ab7da6980be98dcf066e6a08fc"
     },
     "mihomo-full/instagram.list": {
       "bytes": 2336,
@@ -1788,6 +2030,10 @@
       "bytes": 2336,
       "sha256": "ffe88edb443f2be5b3a9195dcd432994c01b5a8f1cf370a865e453f0134a8ed7"
     },
+    "shadowrocket/domainset/instagram.txt": {
+      "bytes": 1374,
+      "sha256": "9790b307dcda4bceb8adb3498e0a673efc454c254c458f183c093ba93f53d0df"
+    },
     "mihomo-full/threads.list": {
       "bytes": 52,
       "sha256": "2884fee9f55049d733de02c661f25fcbf2ce8ce75418a87dfbd282c90c7a703a"
@@ -1795,6 +2041,10 @@
     "shadowrocket/threads.list": {
       "bytes": 52,
       "sha256": "2884fee9f55049d733de02c661f25fcbf2ce8ce75418a87dfbd282c90c7a703a"
+    },
+    "shadowrocket/domainset/threads.txt": {
+      "bytes": 26,
+      "sha256": "4bfb01944fbf6715f28c9a6153514dc8ddd6ea4cbbfe3c47728b6d80ebfc3d4a"
     },
     "mihomo-full/whatsapp.list": {
       "bytes": 309,
@@ -1804,6 +2054,10 @@
       "bytes": 309,
       "sha256": "e9e2e72eb241fa25a142eea216e67858f48434c01a6ed1ef5213af59acf4cc27"
     },
+    "shadowrocket/domainset/whatsapp.txt": {
+      "bytes": 166,
+      "sha256": "9f10c65b6c12baf284c7dd5a7011bbe6ed3f63ab0b4c8817fdbebe0ca7712520"
+    },
     "mihomo-full/discord.list": {
       "bytes": 869,
       "sha256": "e0cb050b8df52a5aa682cc39ac91d2b613c2975b77fdde7a1214820a7392ded4"
@@ -1811,6 +2065,10 @@
     "shadowrocket/discord.list": {
       "bytes": 869,
       "sha256": "e0cb050b8df52a5aa682cc39ac91d2b613c2975b77fdde7a1214820a7392ded4"
+    },
+    "shadowrocket/domainset/discord.txt": {
+      "bytes": 517,
+      "sha256": "82654d98f827ec198648882c3fb5a319142e6f5990caa271a8fda652198a101e"
     },
     "mihomo-full/reddit.list": {
       "bytes": 350,
@@ -1820,6 +2078,10 @@
       "bytes": 350,
       "sha256": "96427e567c99a3e3149e42de9819a098a01d3b18d9bb1c3f60c9425bed78a27e"
     },
+    "shadowrocket/domainset/reddit.txt": {
+      "bytes": 194,
+      "sha256": "a3e95761950cfaa1efb69b8a46dd9a9a1b962ed411e125e6595efe766575d310"
+    },
     "mihomo-full/linkedin.list": {
       "bytes": 339,
       "sha256": "e9dc817d462b58fed3d8c79addfeb6722c6b66508e22550d475f9b3c0904feaa"
@@ -1827,6 +2089,10 @@
     "shadowrocket/linkedin.list": {
       "bytes": 339,
       "sha256": "e9dc817d462b58fed3d8c79addfeb6722c6b66508e22550d475f9b3c0904feaa"
+    },
+    "shadowrocket/domainset/linkedin.txt": {
+      "bytes": 201,
+      "sha256": "75437262f501d5685e47f9ec277386a4c733ae22948ccf784f56b635e63589b2"
     },
     "mihomo-full/snap.list": {
       "bytes": 253,
@@ -1836,6 +2102,10 @@
       "bytes": 253,
       "sha256": "bac24ab962c0672deedf915ea084d9f1f764e30ccdba5a780de1f3cffec6a3b1"
     },
+    "shadowrocket/domainset/snap.txt": {
+      "bytes": 142,
+      "sha256": "f1191f89749f9bbad13da43b642ee9e07e4cf1faba410e72c574d6df2e1a14ff"
+    },
     "mihomo-full/pinterest.list": {
       "bytes": 1490,
       "sha256": "ddb01e564e22802d0114b87025d6ad46723c9d1101e1ac33d55cf16a89dd1fc9"
@@ -1843,6 +2113,10 @@
     "shadowrocket/pinterest.list": {
       "bytes": 1490,
       "sha256": "ddb01e564e22802d0114b87025d6ad46723c9d1101e1ac33d55cf16a89dd1fc9"
+    },
+    "shadowrocket/domainset/pinterest.txt": {
+      "bytes": 814,
+      "sha256": "bfd910f45285ce0228fa34f1df4ca15d2c2c760608325532161d9e1f74e9912d"
     },
     "mihomo-full/tumblr.list": {
       "bytes": 25,
@@ -1852,6 +2126,10 @@
       "bytes": 25,
       "sha256": "788a2497777dae1f0037c372581c1a2c04cb09e18928747ff1bd208c61a60adb"
     },
+    "shadowrocket/domainset/tumblr.txt": {
+      "bytes": 12,
+      "sha256": "5d562d23f322e86c00480f1595043d212dc834d5c3512cfcbd1776e9ece7d5fb"
+    },
     "mihomo-full/quora.list": {
       "bytes": 158,
       "sha256": "6eb42b71db70a1270af6117dfeb8b49c60e9477255bdba3ab37d755263d58c13"
@@ -1859,6 +2137,10 @@
     "shadowrocket/quora.list": {
       "bytes": 158,
       "sha256": "6eb42b71db70a1270af6117dfeb8b49c60e9477255bdba3ab37d755263d58c13"
+    },
+    "shadowrocket/domainset/quora.txt": {
+      "bytes": 86,
+      "sha256": "964504c3585f088878954c604b6eae0bf9fc66ce47fd5e8cd1e110a220699015"
     },
     "mihomo-full/github.list": {
       "bytes": 2621,
@@ -1868,6 +2150,10 @@
       "bytes": 2621,
       "sha256": "dad439a302276b6265dc98e96ee6f7b47686180139573cf6ee963f43162b2e9b"
     },
+    "shadowrocket/domainset/github.txt": {
+      "bytes": 1961,
+      "sha256": "dd3c5d7cbd193f4e8108f04574006421fe769715aec178a314648dbd2cf405e3"
+    },
     "mihomo-full/gitlab.list": {
       "bytes": 156,
       "sha256": "d10a25afd52d27ec98863ae271116c39b9f96a3ca487119642ea524fd5167531"
@@ -1876,13 +2162,21 @@
       "bytes": 156,
       "sha256": "d10a25afd52d27ec98863ae271116c39b9f96a3ca487119642ea524fd5167531"
     },
+    "shadowrocket/domainset/gitlab.txt": {
+      "bytes": 97,
+      "sha256": "0b638d17210de3a0d36231861c1d52bc502724db403060f01b9e17c0f9b7bd5a"
+    },
     "mihomo-full/onedrive.list": {
-      "bytes": 568,
-      "sha256": "852b510ca554591c6867f36b6e536e2844c3aec06827cb7c5b4eb645f3bcf832"
+      "bytes": 540,
+      "sha256": "f7b6307a1bfbab4bdc32202a00a9db9fff8c11bd84feba22f97c6201d9e8ed86"
     },
     "shadowrocket/onedrive.list": {
-      "bytes": 568,
-      "sha256": "852b510ca554591c6867f36b6e536e2844c3aec06827cb7c5b4eb645f3bcf832"
+      "bytes": 540,
+      "sha256": "f7b6307a1bfbab4bdc32202a00a9db9fff8c11bd84feba22f97c6201d9e8ed86"
+    },
+    "shadowrocket/domainset/onedrive.txt": {
+      "bytes": 277,
+      "sha256": "0422dcd22c7073e9a73ce2a2472f7f8be4667bb5166d9894afd55fd106a46314"
     },
     "mihomo-full/teamviewer.list": {
       "bytes": 174,
@@ -1892,6 +2186,10 @@
       "bytes": 174,
       "sha256": "630a8807e77e24f5752c6ad98246e79b0d490edf1a7e25d73605cee583f37c20"
     },
+    "shadowrocket/domainset/teamviewer.txt": {
+      "bytes": 121,
+      "sha256": "29a00660aafbb4f5b576a50d58b8b816ad2fdf5c14a8bba8678f48a47d28fdaf"
+    },
     "mihomo-full/microsoft@cn.list": {
       "bytes": 6254,
       "sha256": "04a7231c141abfbd0de36f886b122840f8e43e63ef1963d568efb7ee5c20d087"
@@ -1899,6 +2197,10 @@
     "shadowrocket/microsoft@cn.list": {
       "bytes": 6254,
       "sha256": "04a7231c141abfbd0de36f886b122840f8e43e63ef1963d568efb7ee5c20d087"
+    },
+    "shadowrocket/domainset/microsoft@cn.txt": {
+      "bytes": 4097,
+      "sha256": "6ad5d9837c490a47c7240bfd83ac60d96443fbde940ea7c0dbfb6b020fa1554e"
     },
     "mihomo-full/xbox.list": {
       "bytes": 1196,
@@ -1908,6 +2210,10 @@
       "bytes": 1196,
       "sha256": "3cef341887c62fb4eb8d934f8cd4f56210bbe2b3c46d0f3e5565c95c85c85218"
     },
+    "shadowrocket/domainset/xbox.txt": {
+      "bytes": 656,
+      "sha256": "fb54c5ffb0250dbf141a40c1fff209dad8d9b57660a5733942be12b3bfb8c620"
+    },
     "mihomo-full/microsoft.list": {
       "bytes": 24376,
       "sha256": "43394eccfbd160c804203e434d6fa5f81f803e408a560392ebf7baa123b9522a"
@@ -1915,6 +2221,10 @@
     "shadowrocket/microsoft.list": {
       "bytes": 24376,
       "sha256": "43394eccfbd160c804203e434d6fa5f81f803e408a560392ebf7baa123b9522a"
+    },
+    "shadowrocket/domainset/microsoft.txt": {
+      "bytes": 15180,
+      "sha256": "015c0d77ee36394fde366fbf9b0a6fefd5aeaf16113c5e065347cb265e77547a"
     },
     "mihomo-full/apple-intelligence.list": {
       "bytes": 166,
@@ -1924,13 +2234,21 @@
       "bytes": 166,
       "sha256": "361f104334286a09be757988c7855e248903d11eaa174cbdef9fe322c7005f30"
     },
+    "shadowrocket/domainset/apple-intelligence.txt": {
+      "bytes": 131,
+      "sha256": "ca744ddd0e971dae123519022d2ade626c9881a3564c0f748fa5bd04e5a77a06"
+    },
     "mihomo-full/apple-cn.list": {
-      "bytes": 5250,
-      "sha256": "634f7e38fa86732a49e20f51010adf0aa968a81ec6d2df3ebd9b3c974ea9552e"
+      "bytes": 5272,
+      "sha256": "42307646ac19bb2ae5f65878954a425900d182eedfc74d22a12725d436ed6633"
     },
     "shadowrocket/apple-cn.list": {
-      "bytes": 5250,
-      "sha256": "634f7e38fa86732a49e20f51010adf0aa968a81ec6d2df3ebd9b3c974ea9552e"
+      "bytes": 5272,
+      "sha256": "42307646ac19bb2ae5f65878954a425900d182eedfc74d22a12725d436ed6633"
+    },
+    "shadowrocket/domainset/apple-cn.txt": {
+      "bytes": 4110,
+      "sha256": "afb91c7407820ea89f8586813dee7aa5cd51d5f53806060bd9b0b6a5d1145add"
     },
     "mihomo-full/apple.list": {
       "bytes": 53234,
@@ -1940,6 +2258,10 @@
       "bytes": 53234,
       "sha256": "8963c10c2bb93c1b430783908441242e1b61dca330218a7093af6c493c60a23b"
     },
+    "shadowrocket/domainset/apple.txt": {
+      "bytes": 33106,
+      "sha256": "1c56e7ac6713a09ff1d3140727143976b01a56a10e05424b8f26f0d5d5c156bc"
+    },
     "mihomo-full/netflix.list": {
       "bytes": 993,
       "sha256": "717c69b6e1d7aa232efb29e0b77cba617525d48104d9aae3c7b3df0d3e9ab102"
@@ -1947,6 +2269,10 @@
     "shadowrocket/netflix.list": {
       "bytes": 1199,
       "sha256": "6c0502da13bad7e91fcb46ceca17fdd342c3e52ff25ab9ac9762cc9eebb3e674"
+    },
+    "shadowrocket/domainset/netflix.txt": {
+      "bytes": 431,
+      "sha256": "78dba8f23b9eaeb1b44d3eaa017ed916c0ee1d849a1914272625dd4fdf9db22e"
     },
     "mihomo-full/disney.list": {
       "bytes": 6823,
@@ -1956,6 +2282,10 @@
       "bytes": 6996,
       "sha256": "5f9c9053465ab41b878fcc20b96505289db67d73c2549ef35e1897df23967b16"
     },
+    "shadowrocket/domainset/disney.txt": {
+      "bytes": 4064,
+      "sha256": "f6477f3f5b92ba3ef484cd91ffadfc35f3d1a0017e4e26192347b1a56349a405"
+    },
     "mihomo-full/hbo.list": {
       "bytes": 1738,
       "sha256": "0a0b2e649cf22135d8545e9fb28b8628760d0d5b739e04f958225698cbc9e323"
@@ -1963,6 +2293,10 @@
     "shadowrocket/hbo.list": {
       "bytes": 1738,
       "sha256": "0a0b2e649cf22135d8545e9fb28b8628760d0d5b739e04f958225698cbc9e323"
+    },
+    "shadowrocket/domainset/hbo.txt": {
+      "bytes": 893,
+      "sha256": "9408bd570ed06cba8f2c3c32acbd1c2ae3b9ca35219d5bc2ff359030956e02f4"
     },
     "mihomo-full/hulu.list": {
       "bytes": 1311,
@@ -1972,6 +2306,10 @@
       "bytes": 1311,
       "sha256": "5f2da8353e6862ab3415b805923663189c6f4b8a0a2c2056b96ddff0915a938f"
     },
+    "shadowrocket/domainset/hulu.txt": {
+      "bytes": 693,
+      "sha256": "db0bde32a523226dfcf0a4106307f38030c8fc91742bf9918ac3ee547d6c32e6"
+    },
     "mihomo-full/primevideo.list": {
       "bytes": 799,
       "sha256": "4a0d0c32f2d0d136b8a1a3d619c4e81618ba254f294e55b8d13f544c5f11e4e6"
@@ -1979,6 +2317,10 @@
     "shadowrocket/primevideo.list": {
       "bytes": 799,
       "sha256": "4a0d0c32f2d0d136b8a1a3d619c4e81618ba254f294e55b8d13f544c5f11e4e6"
+    },
+    "shadowrocket/domainset/primevideo.txt": {
+      "bytes": 547,
+      "sha256": "30e1dfb17b5bd0b5d8f7e7dccf3ef7153802093ab8d59b151fd83caad44e41a8"
     },
     "mihomo-full/twitch.list": {
       "bytes": 1204,
@@ -1988,6 +2330,10 @@
       "bytes": 1204,
       "sha256": "27defcd878030a26d607431750e6394bf109c942e853554b18fab1825a0af4a5"
     },
+    "shadowrocket/domainset/twitch.txt": {
+      "bytes": 911,
+      "sha256": "63b9c90752f0c99fa2e04174c345a43e264f1a35c7afabd8f358aa3115a4d57e"
+    },
     "mihomo-full/spotify.list": {
       "bytes": 911,
       "sha256": "f3454fbe8e07e8e143b273332bac6a9965862390d98c80f275f58c77e2fd2e94"
@@ -1995,6 +2341,10 @@
     "shadowrocket/spotify.list": {
       "bytes": 911,
       "sha256": "f3454fbe8e07e8e143b273332bac6a9965862390d98c80f275f58c77e2fd2e94"
+    },
+    "shadowrocket/domainset/spotify.txt": {
+      "bytes": 607,
+      "sha256": "f72ef3819120e62b7adda35aca9f00cdf544d3255e18dc72900d56bc433fbcc9"
     },
     "mihomo-full/steam.list": {
       "bytes": 2024,
@@ -2004,6 +2354,10 @@
       "bytes": 2024,
       "sha256": "cedce81e4540d1dda9d11c90f3d65d5b8b505b98bd2f4221b95480056950079e"
     },
+    "shadowrocket/domainset/steam.txt": {
+      "bytes": 1345,
+      "sha256": "42c02df3cfc0728da6023a47482faa95dadf6058184d01f1e55fd9059090cf8c"
+    },
     "mihomo-full/ea.list": {
       "bytes": 5097,
       "sha256": "bcb0b9770c7792dfe279b782d5234d345e836728d50e8bb158f54940a252cb25"
@@ -2011,6 +2365,10 @@
     "shadowrocket/ea.list": {
       "bytes": 5097,
       "sha256": "bcb0b9770c7792dfe279b782d5234d345e836728d50e8bb158f54940a252cb25"
+    },
+    "shadowrocket/domainset/ea.txt": {
+      "bytes": 2988,
+      "sha256": "0c4e1d29fc4d8d259292ef78f7ee3e660790461fcede15c10462feb85ddb42c7"
     },
     "mihomo-full/ubisoft.list": {
       "bytes": 1051,
@@ -2020,6 +2378,10 @@
       "bytes": 1051,
       "sha256": "8bdc6945af91d69ca45aa7ca4fcee18047ea45c1c3ffdcb3b2ed12fee3769180"
     },
+    "shadowrocket/domainset/ubisoft.txt": {
+      "bytes": 810,
+      "sha256": "c2262875cc4c50a0e28b0fbd3d86ec5ec7add4ea80caf8f4cefa3aff24bc62f1"
+    },
     "mihomo-full/blizzard.list": {
       "bytes": 781,
       "sha256": "481688a71e0438963ea4d9d4090a41ac93119ee290cdcddd78e150a1830e0fe4"
@@ -2027,6 +2389,10 @@
     "shadowrocket/blizzard.list": {
       "bytes": 781,
       "sha256": "481688a71e0438963ea4d9d4090a41ac93119ee290cdcddd78e150a1830e0fe4"
+    },
+    "shadowrocket/domainset/blizzard.txt": {
+      "bytes": 510,
+      "sha256": "a8b9b097bd0900f4a850eecf0923a112f9c1b493881c8fdc0b058222710c3769"
     },
     "mihomo-full/playstation.list": {
       "bytes": 166,
@@ -2036,6 +2402,10 @@
       "bytes": 166,
       "sha256": "25e87e416aad57d841104816d382eb041293d7babb304b7ebf1394190388c44c"
     },
+    "shadowrocket/domainset/playstation.txt": {
+      "bytes": 101,
+      "sha256": "01e76e511eded7c0ce165055afe6ea95cc10bff8282f686e5265f01c21e0b459"
+    },
     "mihomo-full/nintendo.list": {
       "bytes": 3890,
       "sha256": "3bf09a4c30283fb2dfd3a05eaee3c5dd84559ed6f2b627839a5d619376edae0d"
@@ -2043,6 +2413,10 @@
     "shadowrocket/nintendo.list": {
       "bytes": 3890,
       "sha256": "3bf09a4c30283fb2dfd3a05eaee3c5dd84559ed6f2b627839a5d619376edae0d"
+    },
+    "shadowrocket/domainset/nintendo.txt": {
+      "bytes": 2278,
+      "sha256": "df5d33e08910bcaef3997bb4921f4696762e6c3f54a8ad4868b3558cc6e37059"
     },
     "mihomo-full/riot.list": {
       "bytes": 1606,
@@ -2052,6 +2426,10 @@
       "bytes": 1606,
       "sha256": "b7971093c82f6668d93a7807a2774cde90c1c0139bea4a1cc52a0b957689b157"
     },
+    "shadowrocket/domainset/riot.txt": {
+      "bytes": 910,
+      "sha256": "7b23463f0215817b4203ba3b17392745153ba643fb8bbe96008c382fa7443f7e"
+    },
     "mihomo-full/roblox.list": {
       "bytes": 1430,
       "sha256": "677883b57f8ab452728f29e1e6f7ada8776359aa3cee1d3baacdd4448ebaf1a1"
@@ -2059,6 +2437,10 @@
     "shadowrocket/roblox.list": {
       "bytes": 1430,
       "sha256": "677883b57f8ab452728f29e1e6f7ada8776359aa3cee1d3baacdd4448ebaf1a1"
+    },
+    "shadowrocket/domainset/roblox.txt": {
+      "bytes": 809,
+      "sha256": "562bab8cb7cddde9dbc86100b8c1cca8a02fb63198156376b76c9d599d6442f1"
     },
     "mihomo-full/paypal.list": {
       "bytes": 7586,
@@ -2068,6 +2450,10 @@
       "bytes": 7586,
       "sha256": "7a1343cf94d90a02cb95088092e9b96009074c5c24ff51b01d695e035093a23b"
     },
+    "shadowrocket/domainset/paypal.txt": {
+      "bytes": 4407,
+      "sha256": "928204ac3a27e6a8d36cd202fc9def8db1b9ae15f3af696f071f6fe53e3f25c8"
+    },
     "mihomo-full/amazon@cn.list": {
       "bytes": 1797,
       "sha256": "bfc26e90399b5a92a54da2a145193cbd0230383df7cec7b6c286952b518f4b40"
@@ -2075,6 +2461,10 @@
     "shadowrocket/amazon@cn.list": {
       "bytes": 21893,
       "sha256": "e7278be374c3de0e9f57addf38d682b2d319c7830cc2e1c7e682fc05b9075244"
+    },
+    "shadowrocket/domainset/amazon@cn.txt": {
+      "bytes": 990,
+      "sha256": "a91d2401eb4e46aa6b208d38c2330a740cdb7faa1973ffa4779e704bce2683b9"
     },
     "mihomo-full/amazon.list": {
       "bytes": 7504,
@@ -2084,6 +2474,10 @@
       "bytes": 41342,
       "sha256": "4e97ecbd7530675ad0c2b80fa3ab42fcfa7d02d2e41e52830db7a1d34361958a"
     },
+    "shadowrocket/domainset/amazon.txt": {
+      "bytes": 4203,
+      "sha256": "15d5a1eae6fe7f6bb193e33a2a5b398c40158328214459e4614857c1c89be1f1"
+    },
     "mihomo-full/ebay.list": {
       "bytes": 10417,
       "sha256": "64c1af75eeb78599863477e93e972ee3838c10c56581e8e467522d77f713392e"
@@ -2091,6 +2485,10 @@
     "shadowrocket/ebay.list": {
       "bytes": 10417,
       "sha256": "64c1af75eeb78599863477e93e972ee3838c10c56581e8e467522d77f713392e"
+    },
+    "shadowrocket/domainset/ebay.txt": {
+      "bytes": 5704,
+      "sha256": "b3b960643fa37c9ec1486603160cd918366eca763ad36762174b2e5b052b31df"
     },
     "mihomo-full/stripe.list": {
       "bytes": 233,
@@ -2100,6 +2498,10 @@
       "bytes": 233,
       "sha256": "34023d834833c4678dda2e24dda3f32fc64f50ae71dff62f2d46183cc2443515"
     },
+    "shadowrocket/domainset/stripe.txt": {
+      "bytes": 129,
+      "sha256": "6fb9900f258048f9113c63b0bbc3ad83ed8721859b036f93e6a7f807fa4e040e"
+    },
     "mihomo-full/shopify.list": {
       "bytes": 224,
       "sha256": "def51e85d3606facd6aac15d5b2bcb4993c2979ce2be41b4b5c59dec75b6662a"
@@ -2107,6 +2509,10 @@
     "shadowrocket/shopify.list": {
       "bytes": 224,
       "sha256": "def51e85d3606facd6aac15d5b2bcb4993c2979ce2be41b4b5c59dec75b6662a"
+    },
+    "shadowrocket/domainset/shopify.txt": {
+      "bytes": 120,
+      "sha256": "b38c0d5beab41d86f9c8fc734ea431d3066b1f85a16cf787a20d4f782a9bc748"
     },
     "mihomo-full/tiktok.list": {
       "bytes": 1278,
@@ -2116,6 +2522,10 @@
       "bytes": 1278,
       "sha256": "bef2a6c5868cf0cf74e94451397802625af42b04230949b230d090d750611e55"
     },
+    "shadowrocket/domainset/tiktok.txt": {
+      "bytes": 794,
+      "sha256": "bcc64fbcedeac7d372c07193542de0a7b41d9a9df9cc6c1d7e7959bd04278474"
+    },
     "mihomo-full/epicgames.list": {
       "bytes": 1059,
       "sha256": "2ca744e7f962de4ce74a02b14a129192bacdabe4b80e8ce298e15e00a33bce0b"
@@ -2123,6 +2533,10 @@
     "shadowrocket/epicgames.list": {
       "bytes": 1300,
       "sha256": "659bb0ea3e53fba53aef9f9a5a69da9fda313b9de10f0e9f7d4ca3de058c7d5c"
+    },
+    "shadowrocket/domainset/epicgames.txt": {
+      "bytes": 840,
+      "sha256": "e005afca6e30ea6207ece599c2d3e9da5306d79d19c723d5fa3f8c3cbd337c47"
     },
     "shadowrocket/regex/epicgames.js": {
       "bytes": 535,
@@ -2136,6 +2550,10 @@
       "bytes": 8027,
       "sha256": "fe9deac9351696da4792f1321bc902f9e606f5c62a0c7a93a3c29588f0117b72"
     },
+    "shadowrocket/domainset/adobe.txt": {
+      "bytes": 5451,
+      "sha256": "c819601f53ff2fe3938113ddc7c2d8cc9dc88684d42f8a89ab1d29bf840bd199"
+    },
     "mihomo-full/unity.list": {
       "bytes": 392,
       "sha256": "bfa00c82a0cfb7a8004106e698903c85d669b9c336834cce0c15aaf7041c7367"
@@ -2144,6 +2562,10 @@
       "bytes": 392,
       "sha256": "bfa00c82a0cfb7a8004106e698903c85d669b9c336834cce0c15aaf7041c7367"
     },
+    "shadowrocket/domainset/unity.txt": {
+      "bytes": 249,
+      "sha256": "5d284e96910f9fc0c414e87887d1275106e010fea46496782371a35b3388beef"
+    },
     "mihomo-full/cn.list": {
       "bytes": 2935716,
       "sha256": "772addba506ec023784eb8b53b906178829112574a7bfdd44848c5cb1deb65a3"
@@ -2151,6 +2573,10 @@
     "shadowrocket/cn.list": {
       "bytes": 2935716,
       "sha256": "772addba506ec023784eb8b53b906178829112574a7bfdd44848c5cb1deb65a3"
+    },
+    "shadowrocket/domainset/cn.txt": {
+      "bytes": 1503415,
+      "sha256": "54430b0966d1149256f5addb6aaa55482d1a28e7ba31d4120a36af430e6be1f3"
     },
     "shadowrocket/cn-domainset.txt": {
       "bytes": 1503415,
@@ -2164,6 +2590,10 @@
       "bytes": 122340,
       "sha256": "9e7927f9f931ee04aa935b219089ffc21adb86050fb288dac5cac0fa05d4b3bf"
     },
+    "shadowrocket/domainset/gfw.txt": {
+      "bytes": 64295,
+      "sha256": "84cb5351c4f1b3733997611acc045993e95d96ca77da4811e53f9eefbe107da3"
+    },
     "mihomo-full/geolocation-!cn.list": {
       "bytes": 786806,
       "sha256": "cfb515ee1c82d0fe0d543a06fef826717d129ef844feeb393157d3d7b891bd69"
@@ -2171,6 +2601,10 @@
     "shadowrocket/geolocation-!cn.list": {
       "bytes": 1044281,
       "sha256": "932b6598ccfc5bce03d97bbd2a0f799373738e4511feec9665f99f7a1c4256dd"
+    },
+    "shadowrocket/domainset/geolocation-!cn.txt": {
+      "bytes": 554836,
+      "sha256": "ab194db1c88e594100be06fc0e6622ffa6b48fdaea27b252f2bc577f0e648009"
     },
     "shadowrocket/regex/geolocation-!cn.js": {
       "bytes": 865,
