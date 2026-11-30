@@ -1,0 +1,62 @@
+name: Sync MetaCubeX rules
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5,11 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "categories.txt"
+      - "overrides.json"
+      - "inline-regex.json"
+      - "script-categories.txt"
+      - "regex_rules.py"
+      - "sync_rules.py"
+      - "routing.py"
+      - "tests/**"
+      - ".github/workflows/sync.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-metacubex-rules
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+      - name: Verify conversion
+        run: python3 -m unittest discover -s tests
+      - name: Build rules from official snapshot
+        run: python3 sync_rules.py --require-complete
+      - name: Validate generated script patterns
+        run: |
+          node <<'JS'
+          const { readFileSync } = require('node:fs');
+          const vm = require('node:vm');
+          const manifest = JSON.parse(readFileSync('rules/manifest.json', 'utf8'));
+          for (const category of Object.values(manifest.categories)) {
+            for (const rule of category.regexp.filter(rule => rule.status === 'scripted')) new RegExp(rule.pattern);
+          }
+          for (const pattern of Object.keys(manifest.inline_regexp)) new RegExp(pattern, 'i');
+          for (const file of Object.keys(manifest.files).filter(file => file.endsWith('.js'))) {
+            const script = readFileSync(`rules/${file}`, 'utf8');
+            vm.runInNewContext(script, { $request: { hostname: 'example.invalid' }, $done() {} }, { timeout: 1000 });
+          }
+          JS
+      - name: Publish updated lists
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- rules
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Sync MetaCubeX rules"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
