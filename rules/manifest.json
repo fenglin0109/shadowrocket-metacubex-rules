@@ -1,0 +1,2186 @@
+{
+  "source": {
+    "repository": "https://github.com/MetaCubeX/meta-rules-dat",
+    "branch": "release",
+    "revision": "a2d2ba3b94194416725aec849e9b5d74c4209f82",
+    "sha256": "946ca255ef542eeeb99eb9b5215a51a73b20007b3780b5bd8defac97a1bad0d2"
+  },
+  "categories": {
+    "private": {
+      "full_rule_count": 133,
+      "portable_rule_count": 132,
+      "clash_code": "shared-private",
+      "shadowrocket_file": "shadowrocket/private.list",
+      "shadowrocket_script": "shadowrocket/regex/private.js",
+      "regexp": [
+        {
+          "pattern": "^[a-z]([a-z0-9-]{0,61}[a-z0-9])?$",
+          "status": "scripted",
+          "reason": "finite expansion exceeds the rule limit"
+        }
+      ],
+      "files": [
+        "mihomo-full/private.list",
+        "shadowrocket/private.list",
+        "shadowrocket/regex/private.js"
+      ]
+    },
+    "httpdns": {
+      "full_rule_count": 22,
+      "portable_rule_count": 22,
+      "clash_code": "shared-httpdns",
+      "shadowrocket_file": "shadowrocket/httpdns.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/httpdns.list",
+        "shadowrocket/httpdns.list"
+      ]
+    },
+    "win-update": {
+      "full_rule_count": 364,
+      "portable_rule_count": 364,
+      "clash_code": "shared-win-update",
+      "shadowrocket_file": "shadowrocket/win-update.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/win-update.list",
+        "shadowrocket/win-update.list"
+      ]
+    },
+    "steam@cn": {
+      "full_rule_count": 19,
+      "portable_rule_count": 19,
+      "clash_code": "shared-steam-attr-cn",
+      "shadowrocket_file": "shadowrocket/steam@cn.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/steam@cn.list",
+        "shadowrocket/steam@cn.list"
+      ]
+    },
+    "unitychina": {
+      "full_rule_count": 9,
+      "portable_rule_count": 9,
+      "clash_code": "shared-unitychina",
+      "shadowrocket_file": "shadowrocket/unitychina.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/unitychina.list",
+        "shadowrocket/unitychina.list"
+      ]
+    },
+    "category-ai-!cn": {
+      "full_rule_count": 220,
+      "portable_rule_count": 219,
+      "clash_code": "shared-category-ai-!cn",
+      "shadowrocket_file": "shadowrocket/category-ai-!cn.list",
+      "shadowrocket_script": "shadowrocket/regex/category-ai-!cn.js",
+      "regexp": [
+        {
+          "pattern": "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$",
+          "status": "scripted",
+          "reason": "character class requires regexp semantics"
+        }
+      ],
+      "files": [
+        "mihomo-full/category-ai-!cn.list",
+        "shadowrocket/category-ai-!cn.list",
+        "shadowrocket/regex/category-ai-!cn.js"
+      ]
+    },
+    "notion": {
+      "full_rule_count": 7,
+      "portable_rule_count": 7,
+      "clash_code": "shared-notion",
+      "shadowrocket_file": "shadowrocket/notion.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/notion.list",
+        "shadowrocket/notion.list"
+      ]
+    },
+    "youtube": {
+      "full_rule_count": 178,
+      "portable_rule_count": 178,
+      "clash_code": "shared-youtube",
+      "shadowrocket_file": "shadowrocket/youtube.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/youtube.list",
+        "shadowrocket/youtube.list"
+      ]
+    },
+    "biliintl": {
+      "full_rule_count": 11,
+      "portable_rule_count": 11,
+      "clash_code": "shared-biliintl",
+      "shadowrocket_file": "shadowrocket/biliintl.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/biliintl.list",
+        "shadowrocket/biliintl.list"
+      ]
+    },
+    "bing": {
+      "full_rule_count": 41,
+      "portable_rule_count": 41,
+      "clash_code": "shared-bing",
+      "shadowrocket_file": "shadowrocket/bing.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/bing.list",
+        "shadowrocket/bing.list"
+      ]
+    },
+    "google": {
+      "full_rule_count": 1081,
+      "portable_rule_count": 1079,
+      "clash_code": "shared-google",
+      "shadowrocket_file": "shadowrocket/google.list",
+      "shadowrocket_script": null,
+      "regexp": [
+        {
+          "pattern": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com$",
+          "status": "covered",
+          "emitted": 0
+        },
+        {
+          "pattern": "^r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com$",
+          "status": "covered",
+          "emitted": 0
+        }
+      ],
+      "files": [
+        "mihomo-full/google.list",
+        "shadowrocket/google.list"
+      ]
+    },
+    "telegram": {
+      "full_rule_count": 21,
+      "portable_rule_count": 21,
+      "clash_code": "shared-telegram",
+      "shadowrocket_file": "shadowrocket/telegram.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/telegram.list",
+        "shadowrocket/telegram.list"
+      ]
+    },
+    "twitter": {
+      "full_rule_count": 24,
+      "portable_rule_count": 24,
+      "clash_code": "shared-twitter",
+      "shadowrocket_file": "shadowrocket/twitter.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/twitter.list",
+        "shadowrocket/twitter.list"
+      ]
+    },
+    "facebook": {
+      "full_rule_count": 397,
+      "portable_rule_count": 397,
+      "clash_code": "shared-facebook",
+      "shadowrocket_file": "shadowrocket/facebook.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/facebook.list",
+        "shadowrocket/facebook.list"
+      ]
+    },
+    "instagram": {
+      "full_rule_count": 74,
+      "portable_rule_count": 74,
+      "clash_code": "shared-instagram",
+      "shadowrocket_file": "shadowrocket/instagram.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/instagram.list",
+        "shadowrocket/instagram.list"
+      ]
+    },
+    "threads": {
+      "full_rule_count": 2,
+      "portable_rule_count": 2,
+      "clash_code": "shared-threads",
+      "shadowrocket_file": "shadowrocket/threads.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/threads.list",
+        "shadowrocket/threads.list"
+      ]
+    },
+    "whatsapp": {
+      "full_rule_count": 11,
+      "portable_rule_count": 11,
+      "clash_code": "shared-whatsapp",
+      "shadowrocket_file": "shadowrocket/whatsapp.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/whatsapp.list",
+        "shadowrocket/whatsapp.list"
+      ]
+    },
+    "discord": {
+      "full_rule_count": 28,
+      "portable_rule_count": 28,
+      "clash_code": "shared-discord",
+      "shadowrocket_file": "shadowrocket/discord.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/discord.list",
+        "shadowrocket/discord.list"
+      ]
+    },
+    "reddit": {
+      "full_rule_count": 12,
+      "portable_rule_count": 12,
+      "clash_code": "shared-reddit",
+      "shadowrocket_file": "shadowrocket/reddit.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/reddit.list",
+        "shadowrocket/reddit.list"
+      ]
+    },
+    "linkedin": {
+      "full_rule_count": 12,
+      "portable_rule_count": 12,
+      "clash_code": "shared-linkedin",
+      "shadowrocket_file": "shadowrocket/linkedin.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/linkedin.list",
+        "shadowrocket/linkedin.list"
+      ]
+    },
+    "snap": {
+      "full_rule_count": 9,
+      "portable_rule_count": 9,
+      "clash_code": "shared-snap",
+      "shadowrocket_file": "shadowrocket/snap.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/snap.list",
+        "shadowrocket/snap.list"
+      ]
+    },
+    "pinterest": {
+      "full_rule_count": 52,
+      "portable_rule_count": 52,
+      "clash_code": "shared-pinterest",
+      "shadowrocket_file": "shadowrocket/pinterest.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/pinterest.list",
+        "shadowrocket/pinterest.list"
+      ]
+    },
+    "tumblr": {
+      "full_rule_count": 1,
+      "portable_rule_count": 1,
+      "clash_code": "shared-tumblr",
+      "shadowrocket_file": "shadowrocket/tumblr.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/tumblr.list",
+        "shadowrocket/tumblr.list"
+      ]
+    },
+    "quora": {
+      "full_rule_count": 6,
+      "portable_rule_count": 6,
+      "clash_code": "shared-quora",
+      "shadowrocket_file": "shadowrocket/quora.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/quora.list",
+        "shadowrocket/quora.list"
+      ]
+    },
+    "github": {
+      "full_rule_count": 66,
+      "portable_rule_count": 66,
+      "clash_code": "shared-github",
+      "shadowrocket_file": "shadowrocket/github.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/github.list",
+        "shadowrocket/github.list"
+      ]
+    },
+    "gitlab": {
+      "full_rule_count": 5,
+      "portable_rule_count": 5,
+      "clash_code": "shared-gitlab",
+      "shadowrocket_file": "shadowrocket/gitlab.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/gitlab.list",
+        "shadowrocket/gitlab.list"
+      ]
+    },
+    "onedrive": {
+      "full_rule_count": 19,
+      "portable_rule_count": 19,
+      "clash_code": "shared-onedrive",
+      "shadowrocket_file": "shadowrocket/onedrive.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/onedrive.list",
+        "shadowrocket/onedrive.list"
+      ]
+    },
+    "teamviewer": {
+      "full_rule_count": 5,
+      "portable_rule_count": 5,
+      "clash_code": "shared-teamviewer",
+      "shadowrocket_file": "shadowrocket/teamviewer.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/teamviewer.list",
+        "shadowrocket/teamviewer.list"
+      ]
+    },
+    "microsoft@cn": {
+      "full_rule_count": 189,
+      "portable_rule_count": 189,
+      "clash_code": "shared-microsoft-attr-cn",
+      "shadowrocket_file": "shadowrocket/microsoft@cn.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/microsoft@cn.list",
+        "shadowrocket/microsoft@cn.list"
+      ]
+    },
+    "xbox": {
+      "full_rule_count": 42,
+      "portable_rule_count": 42,
+      "clash_code": "shared-xbox",
+      "shadowrocket_file": "shadowrocket/xbox.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/xbox.list",
+        "shadowrocket/xbox.list"
+      ]
+    },
+    "microsoft": {
+      "full_rule_count": 761,
+      "portable_rule_count": 761,
+      "clash_code": "shared-microsoft",
+      "shadowrocket_file": "shadowrocket/microsoft.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/microsoft.list",
+        "shadowrocket/microsoft.list"
+      ]
+    },
+    "apple-intelligence": {
+      "full_rule_count": 5,
+      "portable_rule_count": 5,
+      "clash_code": "shared-apple-intelligence",
+      "shadowrocket_file": "shadowrocket/apple-intelligence.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/apple-intelligence.list",
+        "shadowrocket/apple-intelligence.list"
+      ]
+    },
+    "apple-cn": {
+      "full_rule_count": 165,
+      "portable_rule_count": 165,
+      "clash_code": "shared-apple-cn",
+      "shadowrocket_file": "shadowrocket/apple-cn.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/apple-cn.list",
+        "shadowrocket/apple-cn.list"
+      ]
+    },
+    "apple": {
+      "full_rule_count": 1666,
+      "portable_rule_count": 1666,
+      "clash_code": "shared-apple",
+      "shadowrocket_file": "shadowrocket/apple.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/apple.list",
+        "shadowrocket/apple.list"
+      ]
+    },
+    "netflix": {
+      "full_rule_count": 28,
+      "portable_rule_count": 32,
+      "clash_code": "shared-netflix",
+      "shadowrocket_file": "shadowrocket/netflix.list",
+      "shadowrocket_script": null,
+      "regexp": [
+        {
+          "pattern": "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
+          "status": "converted",
+          "emitted": 2
+        },
+        {
+          "pattern": "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
+          "status": "converted",
+          "emitted": 2
+        },
+        {
+          "pattern": "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
+          "status": "converted",
+          "emitted": 2
+        },
+        {
+          "pattern": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
+          "status": "converted",
+          "emitted": 2
+        }
+      ],
+      "files": [
+        "mihomo-full/netflix.list",
+        "shadowrocket/netflix.list"
+      ]
+    },
+    "disney": {
+      "full_rule_count": 225,
+      "portable_rule_count": 232,
+      "clash_code": "shared-disney",
+      "shadowrocket_file": "shadowrocket/disney.list",
+      "shadowrocket_script": null,
+      "regexp": [
+        {
+          "pattern": "^hses[1-7]?\\.akamaized\\.net$",
+          "status": "converted",
+          "emitted": 8
+        }
+      ],
+      "files": [
+        "mihomo-full/disney.list",
+        "shadowrocket/disney.list"
+      ]
+    },
+    "hbo": {
+      "full_rule_count": 65,
+      "portable_rule_count": 65,
+      "clash_code": "shared-hbo",
+      "shadowrocket_file": "shadowrocket/hbo.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/hbo.list",
+        "shadowrocket/hbo.list"
+      ]
+    },
+    "hulu": {
+      "full_rule_count": 48,
+      "portable_rule_count": 48,
+      "clash_code": "shared-hulu",
+      "shadowrocket_file": "shadowrocket/hulu.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/hulu.list",
+        "shadowrocket/hulu.list"
+      ]
+    },
+    "primevideo": {
+      "full_rule_count": 24,
+      "portable_rule_count": 24,
+      "clash_code": "shared-primevideo",
+      "shadowrocket_file": "shadowrocket/primevideo.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/primevideo.list",
+        "shadowrocket/primevideo.list"
+      ]
+    },
+    "twitch": {
+      "full_rule_count": 35,
+      "portable_rule_count": 35,
+      "clash_code": "shared-twitch",
+      "shadowrocket_file": "shadowrocket/twitch.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/twitch.list",
+        "shadowrocket/twitch.list"
+      ]
+    },
+    "spotify": {
+      "full_rule_count": 28,
+      "portable_rule_count": 28,
+      "clash_code": "shared-spotify",
+      "shadowrocket_file": "shadowrocket/spotify.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/spotify.list",
+        "shadowrocket/spotify.list"
+      ]
+    },
+    "steam": {
+      "full_rule_count": 61,
+      "portable_rule_count": 61,
+      "clash_code": "shared-steam",
+      "shadowrocket_file": "shadowrocket/steam.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/steam.list",
+        "shadowrocket/steam.list"
+      ]
+    },
+    "ea": {
+      "full_rule_count": 165,
+      "portable_rule_count": 165,
+      "clash_code": "shared-ea",
+      "shadowrocket_file": "shadowrocket/ea.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/ea.list",
+        "shadowrocket/ea.list"
+      ]
+    },
+    "ubisoft": {
+      "full_rule_count": 31,
+      "portable_rule_count": 31,
+      "clash_code": "shared-ubisoft",
+      "shadowrocket_file": "shadowrocket/ubisoft.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/ubisoft.list",
+        "shadowrocket/ubisoft.list"
+      ]
+    },
+    "blizzard": {
+      "full_rule_count": 25,
+      "portable_rule_count": 25,
+      "clash_code": "shared-blizzard",
+      "shadowrocket_file": "shadowrocket/blizzard.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/blizzard.list",
+        "shadowrocket/blizzard.list"
+      ]
+    },
+    "playstation": {
+      "full_rule_count": 5,
+      "portable_rule_count": 5,
+      "clash_code": "shared-playstation",
+      "shadowrocket_file": "shadowrocket/playstation.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/playstation.list",
+        "shadowrocket/playstation.list"
+      ]
+    },
+    "nintendo": {
+      "full_rule_count": 124,
+      "portable_rule_count": 124,
+      "clash_code": "shared-nintendo",
+      "shadowrocket_file": "shadowrocket/nintendo.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/nintendo.list",
+        "shadowrocket/nintendo.list"
+      ]
+    },
+    "riot": {
+      "full_rule_count": 54,
+      "portable_rule_count": 54,
+      "clash_code": "shared-riot",
+      "shadowrocket_file": "shadowrocket/riot.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/riot.list",
+        "shadowrocket/riot.list"
+      ]
+    },
+    "roblox": {
+      "full_rule_count": 51,
+      "portable_rule_count": 51,
+      "clash_code": "shared-roblox",
+      "shadowrocket_file": "shadowrocket/roblox.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/roblox.list",
+        "shadowrocket/roblox.list"
+      ]
+    },
+    "paypal": {
+      "full_rule_count": 245,
+      "portable_rule_count": 245,
+      "clash_code": "shared-paypal",
+      "shadowrocket_file": "shadowrocket/paypal.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/paypal.list",
+        "shadowrocket/paypal.list"
+      ]
+    },
+    "amazon@cn": {
+      "full_rule_count": 57,
+      "portable_rule_count": 605,
+      "clash_code": "shared-amazon-attr-cn",
+      "shadowrocket_file": "shadowrocket/amazon@cn.list",
+      "shadowrocket_script": null,
+      "regexp": [
+        {
+          "pattern": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
+          "status": "converted",
+          "emitted": 400
+        },
+        {
+          "pattern": ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
+          "status": "converted",
+          "emitted": 150
+        }
+      ],
+      "files": [
+        "mihomo-full/amazon@cn.list",
+        "shadowrocket/amazon@cn.list"
+      ]
+    },
+    "amazon": {
+      "full_rule_count": 250,
+      "portable_rule_count": 1197,
+      "clash_code": "shared-amazon",
+      "shadowrocket_file": "shadowrocket/amazon.list",
+      "shadowrocket_script": null,
+      "regexp": [
+        {
+          "pattern": ".+\\.awsdns-[0-9][0-9]\\.(co\\.uk|com|net|org)$",
+          "status": "converted",
+          "emitted": 400
+        },
+        {
+          "pattern": ".+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$",
+          "status": "converted",
+          "emitted": 400
+        },
+        {
+          "pattern": ".+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$",
+          "status": "converted",
+          "emitted": 150
+        }
+      ],
+      "files": [
+        "mihomo-full/amazon.list",
+        "shadowrocket/amazon.list"
+      ]
+    },
+    "ebay": {
+      "full_rule_count": 363,
+      "portable_rule_count": 363,
+      "clash_code": "shared-ebay",
+      "shadowrocket_file": "shadowrocket/ebay.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/ebay.list",
+        "shadowrocket/ebay.list"
+      ]
+    },
+    "stripe": {
+      "full_rule_count": 8,
+      "portable_rule_count": 8,
+      "clash_code": "shared-stripe",
+      "shadowrocket_file": "shadowrocket/stripe.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/stripe.list",
+        "shadowrocket/stripe.list"
+      ]
+    },
+    "shopify": {
+      "full_rule_count": 8,
+      "portable_rule_count": 8,
+      "clash_code": "shared-shopify",
+      "shadowrocket_file": "shadowrocket/shopify.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/shopify.list",
+        "shadowrocket/shopify.list"
+      ]
+    },
+    "tiktok": {
+      "full_rule_count": 40,
+      "portable_rule_count": 40,
+      "clash_code": "shared-tiktok",
+      "shadowrocket_file": "shadowrocket/tiktok.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/tiktok.list",
+        "shadowrocket/tiktok.list"
+      ]
+    },
+    "epicgames": {
+      "full_rule_count": 33,
+      "portable_rule_count": 40,
+      "clash_code": "shared-epicgames",
+      "shadowrocket_file": "shadowrocket/epicgames.list",
+      "shadowrocket_script": "shadowrocket/regex/epicgames.js",
+      "regexp": [
+        {
+          "pattern": "^cdn\\d-epicgames-\\d+\\.file\\.myqcloud\\.com$",
+          "status": "scripted",
+          "reason": "unbounded repetition of a restricted character or group"
+        },
+        {
+          "pattern": "^epicgames-download\\d-\\d+\\.file\\.myqcloud\\.com$",
+          "status": "scripted",
+          "reason": "unbounded repetition of a restricted character or group"
+        },
+        {
+          "pattern": "^epicgames-download\\d\\.akamaized\\.net$",
+          "status": "converted",
+          "emitted": 10
+        }
+      ],
+      "files": [
+        "mihomo-full/epicgames.list",
+        "shadowrocket/epicgames.list",
+        "shadowrocket/regex/epicgames.js"
+      ]
+    },
+    "adobe": {
+      "full_rule_count": 260,
+      "portable_rule_count": 260,
+      "clash_code": "shared-adobe",
+      "shadowrocket_file": "shadowrocket/adobe.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/adobe.list",
+        "shadowrocket/adobe.list"
+      ]
+    },
+    "unity": {
+      "full_rule_count": 11,
+      "portable_rule_count": 11,
+      "clash_code": "shared-unity",
+      "shadowrocket_file": "shadowrocket/unity.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/unity.list",
+        "shadowrocket/unity.list"
+      ]
+    },
+    "cn": {
+      "full_rule_count": 110177,
+      "portable_rule_count": 110177,
+      "clash_code": "shared-cn",
+      "shadowrocket_file": "shadowrocket/cn.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/cn.list",
+        "shadowrocket/cn.list",
+        "shadowrocket/cn-domainset.txt"
+      ]
+    },
+    "gfw": {
+      "full_rule_count": 4465,
+      "portable_rule_count": 4465,
+      "clash_code": "shared-gfw",
+      "shadowrocket_file": "shadowrocket/gfw.list",
+      "shadowrocket_script": null,
+      "regexp": [],
+      "files": [
+        "mihomo-full/gfw.list",
+        "shadowrocket/gfw.list"
+      ]
+    },
+    "geolocation-!cn": {
+      "full_rule_count": 27401,
+      "portable_rule_count": 37341,
+      "clash_code": "shared-geolocation-!cn",
+      "shadowrocket_file": "shadowrocket/geolocation-!cn.list",
+      "shadowrocket_script": "shadowrocket/regex/geolocation-!cn.js",
+      "regexp": [
+        {
+          "pattern": "(^|\\.)13mei[5-7]\\.buzz$",
+          "status": "converted",
+          "emitted": 3
+        },
+        {
+          "pattern": "(^|\\.)18j[efg]\\.life$",
+          "status": "converted",
+          "emitted": 3
+        },
+        {
+          "pattern": "(^|\\.)18jmttios[0-9]{2}\\.com$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)18tv[1-5]\\.com$",
+          "status": "converted",
+          "emitted": 5
+        },
+        {
+          "pattern": "(^|\\.)1[0-9]{2}\\.one$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)2024(3[0-9]|4[0-9]|6[0-9]|7[0-9])\\.xyz$",
+          "status": "converted",
+          "emitted": 40
+        },
+        {
+          "pattern": "(^|\\.)3[0-9]{2}\\.icu$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)3[0-9]{2}\\.one$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)69bag[0-1][1-9]?\\.com$",
+          "status": "converted",
+          "emitted": 20
+        },
+        {
+          "pattern": "(^|\\.)783([a-z][a-z]?)?\\.tv$",
+          "status": "converted",
+          "emitted": 703
+        },
+        {
+          "pattern": "(^|\\.)7mm0([0-1][0-9]?)?\\.com$",
+          "status": "converted",
+          "emitted": 23
+        },
+        {
+          "pattern": "(^|\\.)8dgo[1-57-9]\\.com$",
+          "status": "converted",
+          "emitted": 8
+        },
+        {
+          "pattern": "(^|\\.)91cg([1-9]|[0-9][1-9])?\\.com$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)91p[0-9][0-9]?\\.com$",
+          "status": "converted",
+          "emitted": 110
+        },
+        {
+          "pattern": "(^|\\.)91porn[0-9]?\\.store$",
+          "status": "converted",
+          "emitted": 11
+        },
+        {
+          "pattern": "(^|\\.)91porn[0-9]{3}\\.me$",
+          "status": "converted",
+          "emitted": 1000
+        },
+        {
+          "pattern": "(^|\\.)91porn[fvxy]\\.com$",
+          "status": "converted",
+          "emitted": 4
+        },
+        {
+          "pattern": "(^|\\.)91porn\\.(best|com|cool|fun|group|party|plus|site|tw|work)$",
+          "status": "converted",
+          "emitted": 10
+        },
+        {
+          "pattern": "(^|\\.)91porna[1-7]?\\.com$",
+          "status": "converted",
+          "emitted": 8
+        },
+        {
+          "pattern": "(^|\\.)91sew1[1-6]\\.buzz$",
+          "status": "converted",
+          "emitted": 6
+        },
+        {
+          "pattern": "(^|\\.)91wang[1-9]\\.com$",
+          "status": "converted",
+          "emitted": 9
+        },
+        {
+          "pattern": "(^|\\.)989[a-z]?\\.tv$",
+          "status": "converted",
+          "emitted": 27
+        },
+        {
+          "pattern": "(^|\\.)99pp[1-9][0-9]\\.com$",
+          "status": "converted",
+          "emitted": 90
+        },
+        {
+          "pattern": "(^|\\.)9cha[0-9]{2}\\.cc$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)[1-5]gaoap\\.com$",
+          "status": "converted",
+          "emitted": 5
+        },
+        {
+          "pattern": "(^|\\.)[1-9]+aipai\\.(com|net)$",
+          "status": "scripted",
+          "reason": "unbounded repetition of a restricted character or group"
+        },
+        {
+          "pattern": "(^|\\.)[1-9]+zipai\\.(com|net)$",
+          "status": "scripted",
+          "reason": "unbounded repetition of a restricted character or group"
+        },
+        {
+          "pattern": "(^|\\.)[1-9]00caocao\\.com$",
+          "status": "converted",
+          "emitted": 9
+        },
+        {
+          "pattern": "(^|\\.)[3-9]0000sao\\.com$",
+          "status": "converted",
+          "emitted": 7
+        },
+        {
+          "pattern": "(^|\\.)[a-z]?fulibl\\.(cc|com|org|net|xyz)$",
+          "status": "converted",
+          "emitted": 135
+        },
+        {
+          "pattern": "(^|\\.)[a-z][1-9][0-9][a-z]\\.com$",
+          "status": "scripted",
+          "reason": "finite expansion exceeds the rule limit"
+        },
+        {
+          "pattern": "(^|\\.)aipa(111|222|333|444|555|666|777|888|999)\\.life$",
+          "status": "converted",
+          "emitted": 9
+        },
+        {
+          "pattern": "(^|\\.)aisejushi(2|3|5|6)\\.com$",
+          "status": "converted",
+          "emitted": 4
+        },
+        {
+          "pattern": "(^|\\.)aiwei[1-9]{2}\\.buzz$",
+          "status": "converted",
+          "emitted": 81
+        },
+        {
+          "pattern": "(^|\\.)apiproxy-device-prod-nlb-.+\\.amazonaws\\.com$",
+          "status": "covered",
+          "emitted": 0
+        },
+        {
+          "pattern": "(^|\\.)apiproxy-website-nlb-prod-.+\\.amazonaws\\.com$",
+          "status": "covered",
+          "emitted": 0
+        },
+        {
+          "pattern": "(^|\\.)aqdk[0-9]{3}\\.com$",
+          "status": "converted",
+          "emitted": 1000
+        },
+        {
+          "pattern": "(^|\\.)avcc1[0-9]\\.com$",
+          "status": "converted",
+          "emitted": 10
+        },
+        {
+          "pattern": "(^|\\.)avstar0[1-9]\\.(com|me)$",
+          "status": "converted",
+          "emitted": 18
+        },
+        {
+          "pattern": "(^|\\.)awjd[1-9]?\\.tv$",
+          "status": "converted",
+          "emitted": 10
+        },
+        {
+          "pattern": "(^|\\.)awwcn[1-9]?\\.top$",
+          "status": "converted",
+          "emitted": 10
+        },
+        {
+          "pattern": "(^|\\.)banyinjia[0-9]?\\.com$",
+          "status": "converted",
+          "emitted": 11
+        },
+        {
+          "pattern": "(^|\\.)bhzyk[1-9]?\\.xyz$",
+          "status": "converted",
+          "emitted": 10
+        },
+        {
+          "pattern": "(^|\\.)bibeidh1[6-8]\\.cc$",
+          "status": "converted",
+          "emitted": 3
+        },
+        {
+          "pattern": "(^|\\.)bilibili3(0[1-9]|1[0-2])\\.xyz$",
+          "status": "converted",
+          "emitted": 12
+        },
+        {
+          "pattern": "(^|\\.)bjini[0-9]{2}\\.buzz$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)byy[0-9][0-9]?\\.icu$",
+          "status": "converted",
+          "emitted": 110
+        },
+        {
+          "pattern": "(^|\\.)byyum([3589]|2[235689]|3[34]|4[1-9]|5[1-79]|6[0134679])?\\.com$",
+          "status": "converted",
+          "emitted": 37
+        },
+        {
+          "pattern": "(^|\\.)cav1(0[2-9]|1[0-9])\\.com$",
+          "status": "converted",
+          "emitted": 18
+        },
+        {
+          "pattern": "(^|\\.)cgbb([1-9]|1[0-9]|20)\\.com$",
+          "status": "converted",
+          "emitted": 20
+        },
+        {
+          "pattern": "(^|\\.)chuzs[1-9]{0,2}\\.buzz$",
+          "status": "converted",
+          "emitted": 91
+        },
+        {
+          "pattern": "(^|\\.)cosaa[a-z]\\.cyou$",
+          "status": "converted",
+          "emitted": 26
+        },
+        {
+          "pattern": "(^|\\.)doufuru[0-9]?\\.cc$",
+          "status": "converted",
+          "emitted": 11
+        },
+        {
+          "pattern": "(^|\\.)doufuru[0-9]{2}?\\.xyz$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)douyintt[0-9]\\.me$",
+          "status": "converted",
+          "emitted": 10
+        },
+        {
+          "pattern": "(^|\\.)dualstack\\.apiproxy-.+\\.amazonaws\\.com$",
+          "status": "covered",
+          "emitted": 0
+        },
+        {
+          "pattern": "(^|\\.)dualstack\\.ichnaea-web-.+\\.amazonaws\\.com$",
+          "status": "covered",
+          "emitted": 0
+        },
+        {
+          "pattern": "(^|\\.)fby[1-9]?[0-9]\\.icu$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)fby[1-9]?[0-9]\\.one$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)fi11sm([0-9]+)?\\.com$",
+          "status": "scripted",
+          "reason": "unbounded repetition of a restricted character or group"
+        },
+        {
+          "pattern": "(^|\\.)fiftymvapi\\..+$",
+          "status": "converted",
+          "emitted": 2
+        },
+        {
+          "pattern": "(^|\\.)flsq[0-9]{2}\\.com$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)forduck[0-1][0-9]\\.com$",
+          "status": "converted",
+          "emitted": 20
+        },
+        {
+          "pattern": "(^|\\.)gaogediao\\.(com|me|net|org)$",
+          "status": "converted",
+          "emitted": 4
+        },
+        {
+          "pattern": "(^|\\.)gossipfuli[0-9]{3,4}\\.xyz$",
+          "status": "scripted",
+          "reason": "finite expansion exceeds the rule limit"
+        },
+        {
+          "pattern": "(^|\\.)guifw3[1-3]\\.cc$",
+          "status": "converted",
+          "emitted": 3
+        },
+        {
+          "pattern": "(^|\\.)h5ccav[1-5]\\.com$",
+          "status": "converted",
+          "emitted": 5
+        },
+        {
+          "pattern": "(^|\\.)hhmen[1-3]\\.xyz$",
+          "status": "converted",
+          "emitted": 3
+        },
+        {
+          "pattern": "(^|\\.)hkfg[1-7]\\.xyz$",
+          "status": "converted",
+          "emitted": 7
+        },
+        {
+          "pattern": "(^|\\.)hs[1-9]{2}\\.vip$",
+          "status": "converted",
+          "emitted": 81
+        },
+        {
+          "pattern": "(^|\\.)jav777\\.(cc|tv|work)$",
+          "status": "converted",
+          "emitted": 3
+        },
+        {
+          "pattern": "(^|\\.)javdb\\d+\\.com$",
+          "status": "scripted",
+          "reason": "unbounded repetition of a restricted character or group"
+        },
+        {
+          "pattern": "(^|\\.)jb[1-9][0-9]\\.lol$",
+          "status": "converted",
+          "emitted": 90
+        },
+        {
+          "pattern": "(^|\\.)jbk0([0-1][0-9]?)?\\.com$",
+          "status": "converted",
+          "emitted": 23
+        },
+        {
+          "pattern": "(^|\\.)jdyy[1-9]?\\.me$",
+          "status": "converted",
+          "emitted": 10
+        },
+        {
+          "pattern": "(^|\\.)jiuse[0-9]{1,3}\\.com$",
+          "status": "scripted",
+          "reason": "finite expansion exceeds the rule limit"
+        },
+        {
+          "pattern": "(^|\\.)jmtt\\.(app|live|tv|vip)$",
+          "status": "converted",
+          "emitted": 4
+        },
+        {
+          "pattern": "(^|\\.)jstv[0-9]{2}\\.com$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)kdfl[0-9]{2}\\.xyz$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)kimoav([1-9][0-9]?)?\\.com$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)kpkuang\\.(bond|fun|info|one|us)$",
+          "status": "converted",
+          "emitted": 5
+        },
+        {
+          "pattern": "(^|\\.)ksyp0[1-9]\\.com$",
+          "status": "converted",
+          "emitted": 9
+        },
+        {
+          "pattern": "(^|\\.)lianren[1-7]\\.cc$",
+          "status": "converted",
+          "emitted": 7
+        },
+        {
+          "pattern": "(^|\\.)llyysp[0-9]{4}\\.top$",
+          "status": "scripted",
+          "reason": "finite expansion exceeds the rule limit"
+        },
+        {
+          "pattern": "(^|\\.)loibus(100|101|202|505|606)\\.top$",
+          "status": "converted",
+          "emitted": 5
+        },
+        {
+          "pattern": "(^|\\.)loibus\\.(cc|com|link)$",
+          "status": "converted",
+          "emitted": 3
+        },
+        {
+          "pattern": "(^|\\.)luchuxue([0-9]{0,5})\\.buzz$",
+          "status": "scripted",
+          "reason": "finite expansion exceeds the rule limit"
+        },
+        {
+          "pattern": "(^|\\.)maa18[0-2][0-9]\\.com$",
+          "status": "converted",
+          "emitted": 30
+        },
+        {
+          "pattern": "(^|\\.)madouqu[0-9]{2}\\.cc$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)mdyy[0-1][0-9]\\.com$",
+          "status": "converted",
+          "emitted": 20
+        },
+        {
+          "pattern": "(^|\\.)mdyy[0-9][0-9]\\.cc$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)mimi[0-9]{3}\\.com$",
+          "status": "converted",
+          "emitted": 1000
+        },
+        {
+          "pattern": "(^|\\.)mimi\\.(cfd|lol|onl|sbs|so|vc)$",
+          "status": "converted",
+          "emitted": 6
+        },
+        {
+          "pattern": "(^|\\.)mitao[1-3]\\.tv$",
+          "status": "converted",
+          "emitted": 3
+        },
+        {
+          "pattern": "(^|\\.)mmtv[1-5]\\.life$",
+          "status": "converted",
+          "emitted": 5
+        },
+        {
+          "pattern": "(^|\\.)mmwz\\.(fun|in|la|me|one|pro|pw|run|tv|ws)$",
+          "status": "converted",
+          "emitted": 10
+        },
+        {
+          "pattern": "(^|\\.)momotk([1-9][0-9]?)?\\.uno$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)nnbw[0-2]\\.xyz$",
+          "status": "converted",
+          "emitted": 3
+        },
+        {
+          "pattern": "(^|\\.)putaozy([1-9][0-9]?)?\\.com$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)qqbs([0-9]{2})?\\.vip$",
+          "status": "converted",
+          "emitted": 101
+        },
+        {
+          "pattern": "(^|\\.)qqsp0[1-3]\\.com$",
+          "status": "converted",
+          "emitted": 3
+        },
+        {
+          "pattern": "(^|\\.)rbp[1-9][0-9]\\.com$",
+          "status": "converted",
+          "emitted": 90
+        },
+        {
+          "pattern": "(^|\\.)rbyh[1-9]\\.buzz$",
+          "status": "converted",
+          "emitted": 9
+        },
+        {
+          "pattern": "(^|\\.)rule34\\.(asia|us|world|xxx|xyz)$",
+          "status": "converted",
+          "emitted": 5
+        },
+        {
+          "pattern": "(^|\\.)sao[1-6]0000\\.com$",
+          "status": "converted",
+          "emitted": 6
+        },
+        {
+          "pattern": "(^|\\.)sbyjs2[6-9]\\.buzz$",
+          "status": "converted",
+          "emitted": 4
+        },
+        {
+          "pattern": "(^|\\.)sg11[3-9]\\.me$",
+          "status": "converted",
+          "emitted": 7
+        },
+        {
+          "pattern": "(^|\\.)shdd[0-9]{2}\\.buzz$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)shuangmawei[0-9]{2}\\.buzz$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)smgsp[0-2]?\\.buzz$",
+          "status": "converted",
+          "emitted": 4
+        },
+        {
+          "pattern": "(^|\\.)spankwire[1-9]\\.com$",
+          "status": "converted",
+          "emitted": 9
+        },
+        {
+          "pattern": "(^|\\.)ssphb[0-9]{2}\\.xyz$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)supxxx[0-9]{0,2}\\.com$",
+          "status": "converted",
+          "emitted": 111
+        },
+        {
+          "pattern": "(^|\\.)sycf[0-9]?\\.xyz$",
+          "status": "converted",
+          "emitted": 11
+        },
+        {
+          "pattern": "(^|\\.)syjc1[1-6]\\.xyz$",
+          "status": "converted",
+          "emitted": 6
+        },
+        {
+          "pattern": "(^|\\.)tianbiav([1-9]|1[0-6])?\\.com$",
+          "status": "converted",
+          "emitted": 17
+        },
+        {
+          "pattern": "(^|\\.)tqav[1-9][0-9]\\.com$",
+          "status": "converted",
+          "emitted": 90
+        },
+        {
+          "pattern": "(^|\\.)tt[1-2][0-9]\\.tv$",
+          "status": "converted",
+          "emitted": 20
+        },
+        {
+          "pattern": "(^|\\.)ttghg[1-9][0-9]\\.xyz$",
+          "status": "converted",
+          "emitted": 90
+        },
+        {
+          "pattern": "(^|\\.)tttv([1-9][0-9]?|100)\\.com$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)twav[1-9]\\.xyz$",
+          "status": "converted",
+          "emitted": 9
+        },
+        {
+          "pattern": "(^|\\.)twseb([1-9][0-9]?)?\\.com$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)uu[a-z][1-9][0-9]?\\.com$",
+          "status": "scripted",
+          "reason": "finite expansion exceeds the rule limit"
+        },
+        {
+          "pattern": "(^|\\.)whtdh0[1-3]\\.cc$",
+          "status": "converted",
+          "emitted": 3
+        },
+        {
+          "pattern": "(^|\\.)wmm33[0-5]\\.com$",
+          "status": "converted",
+          "emitted": 6
+        },
+        {
+          "pattern": "(^|\\.)wyfuli[1-9]\\.net$",
+          "status": "converted",
+          "emitted": 9
+        },
+        {
+          "pattern": "(^|\\.)xaa[0-9]?\\.one$",
+          "status": "converted",
+          "emitted": 11
+        },
+        {
+          "pattern": "(^|\\.)xaxy[0-9]{2}\\.one$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)xg[0-9]{2}\\.vip$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)xgyy([0-9]{2})?\\.vip$",
+          "status": "converted",
+          "emitted": 101
+        },
+        {
+          "pattern": "(^|\\.)xingdh([0-9]{3})?\\.xyz$",
+          "status": "converted",
+          "emitted": 1001
+        },
+        {
+          "pattern": "(^|\\.)xlywz[1-9]?\\.cc$",
+          "status": "converted",
+          "emitted": 10
+        },
+        {
+          "pattern": "(^|\\.)xomfsp[1-9]?\\.buzz$",
+          "status": "converted",
+          "emitted": 10
+        },
+        {
+          "pattern": "(^|\\.)xv[0-9]{4}\\.top$",
+          "status": "scripted",
+          "reason": "finite expansion exceeds the rule limit"
+        },
+        {
+          "pattern": "(^|\\.)xxxyaom[0-9]{2}\\.buzz$",
+          "status": "converted",
+          "emitted": 100
+        },
+        {
+          "pattern": "(^|\\.)yiren[1-9][0-9]\\.com$",
+          "status": "converted",
+          "emitted": 90
+        },
+        {
+          "pattern": "(^|\\.)youyuapi\\..+$",
+          "status": "converted",
+          "emitted": 2
+        },
+        {
+          "pattern": "(^|\\.)yrrj[1-9]?\\.buzz$",
+          "status": "converted",
+          "emitted": 10
+        },
+        {
+          "pattern": "(^|\\.)yygc[0-9]?\\.xyz$",
+          "status": "converted",
+          "emitted": 11
+        },
+        {
+          "pattern": "(^|\\.)zayy([0-9]{0,3})?\\.xyz$",
+          "status": "scripted",
+          "reason": "finite expansion exceeds the rule limit"
+        },
+        {
+          "pattern": "(^|\\.)zh9[0-7]\\.net$",
+          "status": "converted",
+          "emitted": 8
+        },
+        {
+          "pattern": "(^|\\.)zy[0-9]{4}\\.top$",
+          "status": "scripted",
+          "reason": "finite expansion exceeds the rule limit"
+        },
+        {
+          "pattern": "(^|\\.)zztt[1-6][0-9]\\.com$",
+          "status": "converted",
+          "emitted": 60
+        },
+        {
+          "pattern": "(^|\\.)zzz[1-9][0-9]\\.top$",
+          "status": "converted",
+          "emitted": 90
+        },
+        {
+          "pattern": ".+\\.awsdns-[0-9][0-9]\\.(co\\.uk|com|net|org)$",
+          "status": "converted",
+          "emitted": 400
+        },
+        {
+          "pattern": ".+\\.dkr\\.ecr\\.[^\\.]+\\.amazonaws\\.com$",
+          "status": "covered",
+          "emitted": 0
+        },
+        {
+          "pattern": "^[0-9]+vod-adaptive\\.akamaized\\.net$",
+          "status": "covered",
+          "emitted": 0
+        },
+        {
+          "pattern": "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$",
+          "status": "covered",
+          "emitted": 0
+        },
+        {
+          "pattern": "^epicgames-download\\d\\.akamaized\\.net$",
+          "status": "covered",
+          "emitted": 0
+        },
+        {
+          "pattern": "^ewcdn[0-9]+\\.nowe\\.com$",
+          "status": "covered",
+          "emitted": 0
+        },
+        {
+          "pattern": "^hses[1-7]?\\.akamaized\\.net$",
+          "status": "covered",
+          "emitted": 0
+        }
+      ],
+      "files": [
+        "mihomo-full/geolocation-!cn.list",
+        "shadowrocket/geolocation-!cn.list",
+        "shadowrocket/regex/geolocation-!cn.js"
+      ]
+    }
+  },
+  "geoip": {
+    "cn": {
+      "file": "shadowrocket/geoip/cn.list",
+      "no_resolve": false,
+      "count": 9735
+    },
+    "private": {
+      "file": "shadowrocket/geoip/private.list",
+      "no_resolve": true,
+      "count": 28
+    },
+    "telegram": {
+      "file": "shadowrocket/geoip/telegram.list",
+      "no_resolve": true,
+      "count": 12
+    }
+  },
+  "inline_regexp": {
+    "^chatgpt-async-webps-prod-\\S+-\\d+\\.webpubsub\\.azure\\.com$": "shadowrocket/inline/chatgpt-pubsub.js",
+    "(?:^|[.-])(sg|us|alisg|useast|uswest)\\d*(?:[.-].*)?\\.mchost\\.guru$": "shadowrocket/inline/trae-regional.js"
+  },
+  "new_script_categories": [],
+  "files": {
+    "geosite.dat": {
+      "bytes": 4353819,
+      "sha256": "946ca255ef542eeeb99eb9b5215a51a73b20007b3780b5bd8defac97a1bad0d2"
+    },
+    "shared-geosite.dat": {
+      "bytes": 7112911,
+      "sha256": "331370d9aaf262b6cb64b7d8eceaeee96506d4dd73a7bf9c384420ece77f5221"
+    },
+    "geoip.dat": {
+      "bytes": 16676025,
+      "sha256": "9dc8e7de8db8300ce27b606f4a30632265713d2f33bcc568c0d2c44c825c8687"
+    },
+    "shadowrocket/inline/chatgpt-pubsub.js": {
+      "bytes": 495,
+      "sha256": "b12dc390e8dd749e45fd572c82d3f0f41735fd583f61dce830f713c436297919"
+    },
+    "shadowrocket/inline/trae-regional.js": {
+      "bytes": 502,
+      "sha256": "cdf167b773a4831392e02a5bd93a77223bd25b8484d274802313bcfc346ab2bb"
+    },
+    "shadowrocket/geoip/cn.list": {
+      "bytes": 236742,
+      "sha256": "0babefe0b9e602e583937f27d5ee9fb06e36068c9827756fc3f54b7307ca9499"
+    },
+    "shadowrocket/geoip/private.list": {
+      "bytes": 899,
+      "sha256": "1affa64f0f97626b1899d4fa5539c8351bbf72da466669e92ec4194068a2f696"
+    },
+    "shadowrocket/geoip/telegram.list": {
+      "bytes": 425,
+      "sha256": "8488e8872cd5609e528119be300a84d0e7e44dafffea24c0cefa5beab1519c11"
+    },
+    "mihomo-full/private.list": {
+      "bytes": 4303,
+      "sha256": "d1357ef498a3e323da9203f58aaf47c0d19083b8d82b29e7d7c9ea782e7211d6"
+    },
+    "shadowrocket/private.list": {
+      "bytes": 4256,
+      "sha256": "0a12195dca956080fae8d577186a5760887fda60fdc3f6a08238cd68a32c8045"
+    },
+    "shadowrocket/regex/private.js": {
+      "bytes": 465,
+      "sha256": "7cdd431c8e8be361cdeb90cb7263fae9519099f742b16dfb0852dbeb19340e4b"
+    },
+    "mihomo-full/httpdns.list": {
+      "bytes": 640,
+      "sha256": "42942b593025c3d638ba25faa673537e2892b4c3de96ce353bf4f11d5fc06f32"
+    },
+    "shadowrocket/httpdns.list": {
+      "bytes": 640,
+      "sha256": "42942b593025c3d638ba25faa673537e2892b4c3de96ce353bf4f11d5fc06f32"
+    },
+    "mihomo-full/win-update.list": {
+      "bytes": 16880,
+      "sha256": "650bae988cd1cbc980b57793107d91315af8a491c9bebe4470e9ee0e937c2561"
+    },
+    "shadowrocket/win-update.list": {
+      "bytes": 16880,
+      "sha256": "650bae988cd1cbc980b57793107d91315af8a491c9bebe4470e9ee0e937c2561"
+    },
+    "mihomo-full/steam@cn.list": {
+      "bytes": 621,
+      "sha256": "58362b9bcaebe92b8ad9ffcb6da5f3399d3b17cfde52eb104b14fe861d61a3c4"
+    },
+    "shadowrocket/steam@cn.list": {
+      "bytes": 621,
+      "sha256": "58362b9bcaebe92b8ad9ffcb6da5f3399d3b17cfde52eb104b14fe861d61a3c4"
+    },
+    "mihomo-full/unitychina.list": {
+      "bytes": 280,
+      "sha256": "42cb11b647aee7b24eca371b079238d6dd4867ececd4018969b3b85014cc5cc3"
+    },
+    "shadowrocket/unitychina.list": {
+      "bytes": 280,
+      "sha256": "42cb11b647aee7b24eca371b079238d6dd4867ececd4018969b3b85014cc5cc3"
+    },
+    "mihomo-full/category-ai-!cn.list": {
+      "bytes": 6776,
+      "sha256": "4752c6028e4be6bdb958f3f837d98b04281710a13f174c0eefb8458af023b612"
+    },
+    "shadowrocket/category-ai-!cn.list": {
+      "bytes": 6705,
+      "sha256": "9045b756bd9ccff8bf7704eb6d7dd984318950cdcfd9f8338adf737df9d5a51a"
+    },
+    "shadowrocket/regex/category-ai-!cn.js": {
+      "bytes": 494,
+      "sha256": "801325448927467c245436d0c98817d35048eb0ab90fdf25c585ef869ac54670"
+    },
+    "mihomo-full/notion.list": {
+      "bytes": 200,
+      "sha256": "c0a7ef5ec0e6b6471d59eeb720e712731b0e3a56dbd6d3ea700c449bf66a408f"
+    },
+    "shadowrocket/notion.list": {
+      "bytes": 200,
+      "sha256": "c0a7ef5ec0e6b6471d59eeb720e712731b0e3a56dbd6d3ea700c449bf66a408f"
+    },
+    "mihomo-full/youtube.list": {
+      "bytes": 4875,
+      "sha256": "b1b22969700b54f84e8c4717cbae5b29bf601990fc4286424fc11b57099abcb6"
+    },
+    "shadowrocket/youtube.list": {
+      "bytes": 4875,
+      "sha256": "b1b22969700b54f84e8c4717cbae5b29bf601990fc4286424fc11b57099abcb6"
+    },
+    "mihomo-full/biliintl.list": {
+      "bytes": 443,
+      "sha256": "3bbafd0293b9ba7ac92d7f2a23497ec41d693060c2b7dd960c54aa60d467fa39"
+    },
+    "shadowrocket/biliintl.list": {
+      "bytes": 443,
+      "sha256": "3bbafd0293b9ba7ac92d7f2a23497ec41d693060c2b7dd960c54aa60d467fa39"
+    },
+    "mihomo-full/bing.list": {
+      "bytes": 1272,
+      "sha256": "1c150306d7bc55124eead3b768260769a534fe2e67b6a782c531ec6758856c4b"
+    },
+    "shadowrocket/bing.list": {
+      "bytes": 1272,
+      "sha256": "1c150306d7bc55124eead3b768260769a534fe2e67b6a782c531ec6758856c4b"
+    },
+    "mihomo-full/google.list": {
+      "bytes": 30386,
+      "sha256": "621d6f16903c490bf2cb64a53e194473d402717c701eb543ef225e1840142450"
+    },
+    "shadowrocket/google.list": {
+      "bytes": 30240,
+      "sha256": "5d37d4fe898ab0670abfd3d4ece68cca4fb1e728bcfb5ccada04d67b8b58f6c0"
+    },
+    "mihomo-full/telegram.list": {
+      "bytes": 546,
+      "sha256": "a1a39e45b89ce8da3def2ed862bdeef0fa67acb9ca50ea3cb017b9a2dd4623d8"
+    },
+    "shadowrocket/telegram.list": {
+      "bytes": 546,
+      "sha256": "a1a39e45b89ce8da3def2ed862bdeef0fa67acb9ca50ea3cb017b9a2dd4623d8"
+    },
+    "mihomo-full/twitter.list": {
+      "bytes": 658,
+      "sha256": "3a8a69c29e77f91252470b03857d9c6e8e8fd038b8985e07330e8705a15866ef"
+    },
+    "shadowrocket/twitter.list": {
+      "bytes": 658,
+      "sha256": "3a8a69c29e77f91252470b03857d9c6e8e8fd038b8985e07330e8705a15866ef"
+    },
+    "mihomo-full/facebook.list": {
+      "bytes": 11892,
+      "sha256": "1928c4fdc7b83386e15bca42bc7fa96dd39c26b72f4f0ffe1bf4f1a14a1b582d"
+    },
+    "shadowrocket/facebook.list": {
+      "bytes": 11892,
+      "sha256": "1928c4fdc7b83386e15bca42bc7fa96dd39c26b72f4f0ffe1bf4f1a14a1b582d"
+    },
+    "mihomo-full/instagram.list": {
+      "bytes": 2336,
+      "sha256": "ffe88edb443f2be5b3a9195dcd432994c01b5a8f1cf370a865e453f0134a8ed7"
+    },
+    "shadowrocket/instagram.list": {
+      "bytes": 2336,
+      "sha256": "ffe88edb443f2be5b3a9195dcd432994c01b5a8f1cf370a865e453f0134a8ed7"
+    },
+    "mihomo-full/threads.list": {
+      "bytes": 52,
+      "sha256": "2884fee9f55049d733de02c661f25fcbf2ce8ce75418a87dfbd282c90c7a703a"
+    },
+    "shadowrocket/threads.list": {
+      "bytes": 52,
+      "sha256": "2884fee9f55049d733de02c661f25fcbf2ce8ce75418a87dfbd282c90c7a703a"
+    },
+    "mihomo-full/whatsapp.list": {
+      "bytes": 309,
+      "sha256": "e9e2e72eb241fa25a142eea216e67858f48434c01a6ed1ef5213af59acf4cc27"
+    },
+    "shadowrocket/whatsapp.list": {
+      "bytes": 309,
+      "sha256": "e9e2e72eb241fa25a142eea216e67858f48434c01a6ed1ef5213af59acf4cc27"
+    },
+    "mihomo-full/discord.list": {
+      "bytes": 869,
+      "sha256": "e0cb050b8df52a5aa682cc39ac91d2b613c2975b77fdde7a1214820a7392ded4"
+    },
+    "shadowrocket/discord.list": {
+      "bytes": 869,
+      "sha256": "e0cb050b8df52a5aa682cc39ac91d2b613c2975b77fdde7a1214820a7392ded4"
+    },
+    "mihomo-full/reddit.list": {
+      "bytes": 350,
+      "sha256": "96427e567c99a3e3149e42de9819a098a01d3b18d9bb1c3f60c9425bed78a27e"
+    },
+    "shadowrocket/reddit.list": {
+      "bytes": 350,
+      "sha256": "96427e567c99a3e3149e42de9819a098a01d3b18d9bb1c3f60c9425bed78a27e"
+    },
+    "mihomo-full/linkedin.list": {
+      "bytes": 339,
+      "sha256": "e9dc817d462b58fed3d8c79addfeb6722c6b66508e22550d475f9b3c0904feaa"
+    },
+    "shadowrocket/linkedin.list": {
+      "bytes": 339,
+      "sha256": "e9dc817d462b58fed3d8c79addfeb6722c6b66508e22550d475f9b3c0904feaa"
+    },
+    "mihomo-full/snap.list": {
+      "bytes": 253,
+      "sha256": "bac24ab962c0672deedf915ea084d9f1f764e30ccdba5a780de1f3cffec6a3b1"
+    },
+    "shadowrocket/snap.list": {
+      "bytes": 253,
+      "sha256": "bac24ab962c0672deedf915ea084d9f1f764e30ccdba5a780de1f3cffec6a3b1"
+    },
+    "mihomo-full/pinterest.list": {
+      "bytes": 1490,
+      "sha256": "ddb01e564e22802d0114b87025d6ad46723c9d1101e1ac33d55cf16a89dd1fc9"
+    },
+    "shadowrocket/pinterest.list": {
+      "bytes": 1490,
+      "sha256": "ddb01e564e22802d0114b87025d6ad46723c9d1101e1ac33d55cf16a89dd1fc9"
+    },
+    "mihomo-full/tumblr.list": {
+      "bytes": 25,
+      "sha256": "788a2497777dae1f0037c372581c1a2c04cb09e18928747ff1bd208c61a60adb"
+    },
+    "shadowrocket/tumblr.list": {
+      "bytes": 25,
+      "sha256": "788a2497777dae1f0037c372581c1a2c04cb09e18928747ff1bd208c61a60adb"
+    },
+    "mihomo-full/quora.list": {
+      "bytes": 158,
+      "sha256": "6eb42b71db70a1270af6117dfeb8b49c60e9477255bdba3ab37d755263d58c13"
+    },
+    "shadowrocket/quora.list": {
+      "bytes": 158,
+      "sha256": "6eb42b71db70a1270af6117dfeb8b49c60e9477255bdba3ab37d755263d58c13"
+    },
+    "mihomo-full/github.list": {
+      "bytes": 2621,
+      "sha256": "dad439a302276b6265dc98e96ee6f7b47686180139573cf6ee963f43162b2e9b"
+    },
+    "shadowrocket/github.list": {
+      "bytes": 2621,
+      "sha256": "dad439a302276b6265dc98e96ee6f7b47686180139573cf6ee963f43162b2e9b"
+    },
+    "mihomo-full/gitlab.list": {
+      "bytes": 156,
+      "sha256": "d10a25afd52d27ec98863ae271116c39b9f96a3ca487119642ea524fd5167531"
+    },
+    "shadowrocket/gitlab.list": {
+      "bytes": 156,
+      "sha256": "d10a25afd52d27ec98863ae271116c39b9f96a3ca487119642ea524fd5167531"
+    },
+    "mihomo-full/onedrive.list": {
+      "bytes": 568,
+      "sha256": "852b510ca554591c6867f36b6e536e2844c3aec06827cb7c5b4eb645f3bcf832"
+    },
+    "shadowrocket/onedrive.list": {
+      "bytes": 568,
+      "sha256": "852b510ca554591c6867f36b6e536e2844c3aec06827cb7c5b4eb645f3bcf832"
+    },
+    "mihomo-full/teamviewer.list": {
+      "bytes": 174,
+      "sha256": "630a8807e77e24f5752c6ad98246e79b0d490edf1a7e25d73605cee583f37c20"
+    },
+    "shadowrocket/teamviewer.list": {
+      "bytes": 174,
+      "sha256": "630a8807e77e24f5752c6ad98246e79b0d490edf1a7e25d73605cee583f37c20"
+    },
+    "mihomo-full/microsoft@cn.list": {
+      "bytes": 6254,
+      "sha256": "04a7231c141abfbd0de36f886b122840f8e43e63ef1963d568efb7ee5c20d087"
+    },
+    "shadowrocket/microsoft@cn.list": {
+      "bytes": 6254,
+      "sha256": "04a7231c141abfbd0de36f886b122840f8e43e63ef1963d568efb7ee5c20d087"
+    },
+    "mihomo-full/xbox.list": {
+      "bytes": 1196,
+      "sha256": "3cef341887c62fb4eb8d934f8cd4f56210bbe2b3c46d0f3e5565c95c85c85218"
+    },
+    "shadowrocket/xbox.list": {
+      "bytes": 1196,
+      "sha256": "3cef341887c62fb4eb8d934f8cd4f56210bbe2b3c46d0f3e5565c95c85c85218"
+    },
+    "mihomo-full/microsoft.list": {
+      "bytes": 24376,
+      "sha256": "43394eccfbd160c804203e434d6fa5f81f803e408a560392ebf7baa123b9522a"
+    },
+    "shadowrocket/microsoft.list": {
+      "bytes": 24376,
+      "sha256": "43394eccfbd160c804203e434d6fa5f81f803e408a560392ebf7baa123b9522a"
+    },
+    "mihomo-full/apple-intelligence.list": {
+      "bytes": 166,
+      "sha256": "361f104334286a09be757988c7855e248903d11eaa174cbdef9fe322c7005f30"
+    },
+    "shadowrocket/apple-intelligence.list": {
+      "bytes": 166,
+      "sha256": "361f104334286a09be757988c7855e248903d11eaa174cbdef9fe322c7005f30"
+    },
+    "mihomo-full/apple-cn.list": {
+      "bytes": 5250,
+      "sha256": "634f7e38fa86732a49e20f51010adf0aa968a81ec6d2df3ebd9b3c974ea9552e"
+    },
+    "shadowrocket/apple-cn.list": {
+      "bytes": 5250,
+      "sha256": "634f7e38fa86732a49e20f51010adf0aa968a81ec6d2df3ebd9b3c974ea9552e"
+    },
+    "mihomo-full/apple.list": {
+      "bytes": 53234,
+      "sha256": "8963c10c2bb93c1b430783908441242e1b61dca330218a7093af6c493c60a23b"
+    },
+    "shadowrocket/apple.list": {
+      "bytes": 53234,
+      "sha256": "8963c10c2bb93c1b430783908441242e1b61dca330218a7093af6c493c60a23b"
+    },
+    "mihomo-full/netflix.list": {
+      "bytes": 993,
+      "sha256": "717c69b6e1d7aa232efb29e0b77cba617525d48104d9aae3c7b3df0d3e9ab102"
+    },
+    "shadowrocket/netflix.list": {
+      "bytes": 1199,
+      "sha256": "6c0502da13bad7e91fcb46ceca17fdd342c3e52ff25ab9ac9762cc9eebb3e674"
+    },
+    "mihomo-full/disney.list": {
+      "bytes": 6823,
+      "sha256": "5daff04b77b9b6687073f91b7aed41811ea6fc78418966fed25dad41dff18179"
+    },
+    "shadowrocket/disney.list": {
+      "bytes": 6996,
+      "sha256": "5f9c9053465ab41b878fcc20b96505289db67d73c2549ef35e1897df23967b16"
+    },
+    "mihomo-full/hbo.list": {
+      "bytes": 1738,
+      "sha256": "0a0b2e649cf22135d8545e9fb28b8628760d0d5b739e04f958225698cbc9e323"
+    },
+    "shadowrocket/hbo.list": {
+      "bytes": 1738,
+      "sha256": "0a0b2e649cf22135d8545e9fb28b8628760d0d5b739e04f958225698cbc9e323"
+    },
+    "mihomo-full/hulu.list": {
+      "bytes": 1311,
+      "sha256": "5f2da8353e6862ab3415b805923663189c6f4b8a0a2c2056b96ddff0915a938f"
+    },
+    "shadowrocket/hulu.list": {
+      "bytes": 1311,
+      "sha256": "5f2da8353e6862ab3415b805923663189c6f4b8a0a2c2056b96ddff0915a938f"
+    },
+    "mihomo-full/primevideo.list": {
+      "bytes": 799,
+      "sha256": "4a0d0c32f2d0d136b8a1a3d619c4e81618ba254f294e55b8d13f544c5f11e4e6"
+    },
+    "shadowrocket/primevideo.list": {
+      "bytes": 799,
+      "sha256": "4a0d0c32f2d0d136b8a1a3d619c4e81618ba254f294e55b8d13f544c5f11e4e6"
+    },
+    "mihomo-full/twitch.list": {
+      "bytes": 1204,
+      "sha256": "27defcd878030a26d607431750e6394bf109c942e853554b18fab1825a0af4a5"
+    },
+    "shadowrocket/twitch.list": {
+      "bytes": 1204,
+      "sha256": "27defcd878030a26d607431750e6394bf109c942e853554b18fab1825a0af4a5"
+    },
+    "mihomo-full/spotify.list": {
+      "bytes": 911,
+      "sha256": "f3454fbe8e07e8e143b273332bac6a9965862390d98c80f275f58c77e2fd2e94"
+    },
+    "shadowrocket/spotify.list": {
+      "bytes": 911,
+      "sha256": "f3454fbe8e07e8e143b273332bac6a9965862390d98c80f275f58c77e2fd2e94"
+    },
+    "mihomo-full/steam.list": {
+      "bytes": 2024,
+      "sha256": "cedce81e4540d1dda9d11c90f3d65d5b8b505b98bd2f4221b95480056950079e"
+    },
+    "shadowrocket/steam.list": {
+      "bytes": 2024,
+      "sha256": "cedce81e4540d1dda9d11c90f3d65d5b8b505b98bd2f4221b95480056950079e"
+    },
+    "mihomo-full/ea.list": {
+      "bytes": 5097,
+      "sha256": "bcb0b9770c7792dfe279b782d5234d345e836728d50e8bb158f54940a252cb25"
+    },
+    "shadowrocket/ea.list": {
+      "bytes": 5097,
+      "sha256": "bcb0b9770c7792dfe279b782d5234d345e836728d50e8bb158f54940a252cb25"
+    },
+    "mihomo-full/ubisoft.list": {
+      "bytes": 1051,
+      "sha256": "8bdc6945af91d69ca45aa7ca4fcee18047ea45c1c3ffdcb3b2ed12fee3769180"
+    },
+    "shadowrocket/ubisoft.list": {
+      "bytes": 1051,
+      "sha256": "8bdc6945af91d69ca45aa7ca4fcee18047ea45c1c3ffdcb3b2ed12fee3769180"
+    },
+    "mihomo-full/blizzard.list": {
+      "bytes": 781,
+      "sha256": "481688a71e0438963ea4d9d4090a41ac93119ee290cdcddd78e150a1830e0fe4"
+    },
+    "shadowrocket/blizzard.list": {
+      "bytes": 781,
+      "sha256": "481688a71e0438963ea4d9d4090a41ac93119ee290cdcddd78e150a1830e0fe4"
+    },
+    "mihomo-full/playstation.list": {
+      "bytes": 166,
+      "sha256": "25e87e416aad57d841104816d382eb041293d7babb304b7ebf1394190388c44c"
+    },
+    "shadowrocket/playstation.list": {
+      "bytes": 166,
+      "sha256": "25e87e416aad57d841104816d382eb041293d7babb304b7ebf1394190388c44c"
+    },
+    "mihomo-full/nintendo.list": {
+      "bytes": 3890,
+      "sha256": "3bf09a4c30283fb2dfd3a05eaee3c5dd84559ed6f2b627839a5d619376edae0d"
+    },
+    "shadowrocket/nintendo.list": {
+      "bytes": 3890,
+      "sha256": "3bf09a4c30283fb2dfd3a05eaee3c5dd84559ed6f2b627839a5d619376edae0d"
+    },
+    "mihomo-full/riot.list": {
+      "bytes": 1606,
+      "sha256": "b7971093c82f6668d93a7807a2774cde90c1c0139bea4a1cc52a0b957689b157"
+    },
+    "shadowrocket/riot.list": {
+      "bytes": 1606,
+      "sha256": "b7971093c82f6668d93a7807a2774cde90c1c0139bea4a1cc52a0b957689b157"
+    },
+    "mihomo-full/roblox.list": {
+      "bytes": 1430,
+      "sha256": "677883b57f8ab452728f29e1e6f7ada8776359aa3cee1d3baacdd4448ebaf1a1"
+    },
+    "shadowrocket/roblox.list": {
+      "bytes": 1430,
+      "sha256": "677883b57f8ab452728f29e1e6f7ada8776359aa3cee1d3baacdd4448ebaf1a1"
+    },
+    "mihomo-full/paypal.list": {
+      "bytes": 7586,
+      "sha256": "7a1343cf94d90a02cb95088092e9b96009074c5c24ff51b01d695e035093a23b"
+    },
+    "shadowrocket/paypal.list": {
+      "bytes": 7586,
+      "sha256": "7a1343cf94d90a02cb95088092e9b96009074c5c24ff51b01d695e035093a23b"
+    },
+    "mihomo-full/amazon@cn.list": {
+      "bytes": 1797,
+      "sha256": "bfc26e90399b5a92a54da2a145193cbd0230383df7cec7b6c286952b518f4b40"
+    },
+    "shadowrocket/amazon@cn.list": {
+      "bytes": 21893,
+      "sha256": "e7278be374c3de0e9f57addf38d682b2d319c7830cc2e1c7e682fc05b9075244"
+    },
+    "mihomo-full/amazon.list": {
+      "bytes": 7504,
+      "sha256": "407962a514f0f280ca419019747746d2499c3f66e66334ed5ae2438680fa350b"
+    },
+    "shadowrocket/amazon.list": {
+      "bytes": 41342,
+      "sha256": "4e97ecbd7530675ad0c2b80fa3ab42fcfa7d02d2e41e52830db7a1d34361958a"
+    },
+    "mihomo-full/ebay.list": {
+      "bytes": 10417,
+      "sha256": "64c1af75eeb78599863477e93e972ee3838c10c56581e8e467522d77f713392e"
+    },
+    "shadowrocket/ebay.list": {
+      "bytes": 10417,
+      "sha256": "64c1af75eeb78599863477e93e972ee3838c10c56581e8e467522d77f713392e"
+    },
+    "mihomo-full/stripe.list": {
+      "bytes": 233,
+      "sha256": "34023d834833c4678dda2e24dda3f32fc64f50ae71dff62f2d46183cc2443515"
+    },
+    "shadowrocket/stripe.list": {
+      "bytes": 233,
+      "sha256": "34023d834833c4678dda2e24dda3f32fc64f50ae71dff62f2d46183cc2443515"
+    },
+    "mihomo-full/shopify.list": {
+      "bytes": 224,
+      "sha256": "def51e85d3606facd6aac15d5b2bcb4993c2979ce2be41b4b5c59dec75b6662a"
+    },
+    "shadowrocket/shopify.list": {
+      "bytes": 224,
+      "sha256": "def51e85d3606facd6aac15d5b2bcb4993c2979ce2be41b4b5c59dec75b6662a"
+    },
+    "mihomo-full/tiktok.list": {
+      "bytes": 1278,
+      "sha256": "bef2a6c5868cf0cf74e94451397802625af42b04230949b230d090d750611e55"
+    },
+    "shadowrocket/tiktok.list": {
+      "bytes": 1278,
+      "sha256": "bef2a6c5868cf0cf74e94451397802625af42b04230949b230d090d750611e55"
+    },
+    "mihomo-full/epicgames.list": {
+      "bytes": 1059,
+      "sha256": "2ca744e7f962de4ce74a02b14a129192bacdabe4b80e8ce298e15e00a33bce0b"
+    },
+    "shadowrocket/epicgames.list": {
+      "bytes": 1300,
+      "sha256": "659bb0ea3e53fba53aef9f9a5a69da9fda313b9de10f0e9f7d4ca3de058c7d5c"
+    },
+    "shadowrocket/regex/epicgames.js": {
+      "bytes": 535,
+      "sha256": "bd94312e9b4934e2cab4c6b40944eb94fec8a08f2080349778611b241a9195ef"
+    },
+    "mihomo-full/adobe.list": {
+      "bytes": 8027,
+      "sha256": "fe9deac9351696da4792f1321bc902f9e606f5c62a0c7a93a3c29588f0117b72"
+    },
+    "shadowrocket/adobe.list": {
+      "bytes": 8027,
+      "sha256": "fe9deac9351696da4792f1321bc902f9e606f5c62a0c7a93a3c29588f0117b72"
+    },
+    "mihomo-full/unity.list": {
+      "bytes": 392,
+      "sha256": "bfa00c82a0cfb7a8004106e698903c85d669b9c336834cce0c15aaf7041c7367"
+    },
+    "shadowrocket/unity.list": {
+      "bytes": 392,
+      "sha256": "bfa00c82a0cfb7a8004106e698903c85d669b9c336834cce0c15aaf7041c7367"
+    },
+    "mihomo-full/cn.list": {
+      "bytes": 2935716,
+      "sha256": "772addba506ec023784eb8b53b906178829112574a7bfdd44848c5cb1deb65a3"
+    },
+    "shadowrocket/cn.list": {
+      "bytes": 2935716,
+      "sha256": "772addba506ec023784eb8b53b906178829112574a7bfdd44848c5cb1deb65a3"
+    },
+    "shadowrocket/cn-domainset.txt": {
+      "bytes": 1503415,
+      "sha256": "54430b0966d1149256f5addb6aaa55482d1a28e7ba31d4120a36af430e6be1f3"
+    },
+    "mihomo-full/gfw.list": {
+      "bytes": 122340,
+      "sha256": "9e7927f9f931ee04aa935b219089ffc21adb86050fb288dac5cac0fa05d4b3bf"
+    },
+    "shadowrocket/gfw.list": {
+      "bytes": 122340,
+      "sha256": "9e7927f9f931ee04aa935b219089ffc21adb86050fb288dac5cac0fa05d4b3bf"
+    },
+    "mihomo-full/geolocation-!cn.list": {
+      "bytes": 786806,
+      "sha256": "cfb515ee1c82d0fe0d543a06fef826717d129ef844feeb393157d3d7b891bd69"
+    },
+    "shadowrocket/geolocation-!cn.list": {
+      "bytes": 1044281,
+      "sha256": "932b6598ccfc5bce03d97bbd2a0f799373738e4511feec9665f99f7a1c4256dd"
+    },
+    "shadowrocket/regex/geolocation-!cn.js": {
+      "bytes": 865,
+      "sha256": "ec8b8e26f21ddd5abffc30dbd3391256936348b7e970ac21077da3bd437b7c5b"
+    }
+  },
+  "regexp_totals": {
+    "converted": 139,
+    "covered": 12,
+    "scripted": 17,
+    "unresolved": 0
+  }
+}
