@@ -2,8 +2,8 @@
   "source": {
     "repository": "https://github.com/MetaCubeX/meta-rules-dat",
     "branch": "release",
-    "revision": "f378ba89c314450fab523fbe913850b54902d8ab",
-    "sha256": "96d7213b0ac12facf99e85375b02b2c719b20b931260957147fbc9f96d535e8e",
+    "revision": "6acc331935fd522d8d210c063e193d3a8bd196e1",
+    "sha256": "f402a9bbbb6de7a1dc3db1fd60f3b78f5f15e974f1d64085ff9e88ac93b98a68",
     "geoip_sha256": "00e3003d790c8e28cc5a177d296226dc0f630c296382abd00e6222064ecdc5a0"
   },
   "categories": {
