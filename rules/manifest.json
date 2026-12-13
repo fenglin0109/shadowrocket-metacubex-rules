@@ -2,8 +2,8 @@
   "source": {
     "repository": "https://github.com/MetaCubeX/meta-rules-dat",
     "branch": "release",
-    "revision": "7861fb5f47989d7d3b438d78cd139c5e28fd3a7b",
-    "sha256": "abd006f37ee36c8fb3c3ea0b6ca1c5770a641798c1e38775cf5886942ed43d7f",
+    "revision": "93afdc161ceed68002ce53e9108f5b071a74c5c6",
+    "sha256": "9bb2fa2c1755f6c8d05577a2dd36890f0f6054f70ac0a092c4c880ac376f701e",
     "geoip_sha256": "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013"
   },
   "categories": {
@@ -898,11 +898,11 @@
       ]
     },
     "geolocation-!cn": {
-      "full_rule_count": 27412,
-      "portable_rule_count": 37352,
+      "full_rule_count": 27419,
+      "portable_rule_count": 37359,
       "shadowrocket_file": "shadowrocket/geolocation-!cn.list",
       "shadowrocket_domainset": "shadowrocket/domainset/geolocation-!cn.txt",
-      "shadowrocket_domainset_count": 36948,
+      "shadowrocket_domainset_count": 36955,
       "shadowrocket_script": "shadowrocket/regex/geolocation-!cn.js",
       "regexp": [
         {
@@ -2216,12 +2216,12 @@
       "sha256": "d9c4ee537c9bc7df58285dd82a82299a706727a1aacb955fa8f03a08f9df47db"
     },
     "shadowrocket/geolocation-!cn.list": {
-      "bytes": 1044549,
-      "sha256": "ccdb9dfa5937b41f3fef48c0526ecbc9530f6dc5e29dca24facba442b66911bc"
+      "bytes": 1044825,
+      "sha256": "472f6baa543a2b074641f281fa9297fe28fe37e5340e62399bcf33960e87ae33"
     },
     "shadowrocket/domainset/geolocation-!cn.txt": {
-      "bytes": 554931,
-      "sha256": "9af4a8775e26e9a6934574f0b154ad82e2fea91e63a32ce2d9fa9e298f074bc4"
+      "bytes": 555152,
+      "sha256": "75fc27f126b0430338d2c9dc6f092db1bf0afa31244105626befdc83231e0b2b"
     },
     "shadowrocket/regex/geolocation-!cn.js": {
       "bytes": 865,
