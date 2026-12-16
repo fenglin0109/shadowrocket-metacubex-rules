@@ -2,8 +2,8 @@
   "source": {
     "repository": "https://github.com/MetaCubeX/meta-rules-dat",
     "branch": "release",
-    "revision": "58e9d88210c19388870c70ec83ca00980492761e",
-    "sha256": "346e6ea9fe56ad1d72d5b1b9a91cd849fdfae705c09c4c2619e283d53e7fbf4d",
+    "revision": "ad186cc553e5e0a9158cc2cb0174d50696516b9d",
+    "sha256": "39938593b6cbc7b143daf4ab057a3576fe01a77f0d7b140def3f9f96e182b1b2",
     "geoip_sha256": "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013"
   },
   "categories": {
@@ -80,11 +80,11 @@
       ]
     },
     "category-ai-!cn": {
-      "full_rule_count": 238,
-      "portable_rule_count": 237,
+      "full_rule_count": 240,
+      "portable_rule_count": 239,
       "shadowrocket_file": "shadowrocket/category-ai-!cn.list",
       "shadowrocket_domainset": "shadowrocket/domainset/category-ai-!cn.txt",
-      "shadowrocket_domainset_count": 237,
+      "shadowrocket_domainset_count": 239,
       "shadowrocket_script": "shadowrocket/regex/category-ai-!cn.js",
       "regexp": [
         {
@@ -113,11 +113,11 @@
       ]
     },
     "youtube": {
-      "full_rule_count": 178,
-      "portable_rule_count": 178,
+      "full_rule_count": 179,
+      "portable_rule_count": 179,
       "shadowrocket_file": "shadowrocket/youtube.list",
       "shadowrocket_domainset": "shadowrocket/domainset/youtube.txt",
-      "shadowrocket_domainset_count": 178,
+      "shadowrocket_domainset_count": 179,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
@@ -152,11 +152,11 @@
       ]
     },
     "google": {
-      "full_rule_count": 1087,
-      "portable_rule_count": 1085,
+      "full_rule_count": 1090,
+      "portable_rule_count": 1088,
       "shadowrocket_file": "shadowrocket/google.list",
       "shadowrocket_domainset": "shadowrocket/domainset/google.txt",
-      "shadowrocket_domainset_count": 1085,
+      "shadowrocket_domainset_count": 1088,
       "shadowrocket_script": null,
       "regexp": [
         {
@@ -898,11 +898,11 @@
       ]
     },
     "geolocation-!cn": {
-      "full_rule_count": 27419,
-      "portable_rule_count": 37359,
+      "full_rule_count": 27422,
+      "portable_rule_count": 37362,
       "shadowrocket_file": "shadowrocket/geolocation-!cn.list",
       "shadowrocket_domainset": "shadowrocket/domainset/geolocation-!cn.txt",
-      "shadowrocket_domainset_count": 36955,
+      "shadowrocket_domainset_count": 36958,
       "shadowrocket_script": "shadowrocket/regex/geolocation-!cn.js",
       "regexp": [
         {
@@ -1756,12 +1756,12 @@
       "sha256": "c02f6bb44767fd2fa2a9aaa9255bdde82700bfe30db4059d86efdf3d0b787cac"
     },
     "shadowrocket/category-ai-!cn.list": {
-      "bytes": 7293,
-      "sha256": "20f16c5cb7a267e8b7ab104ce09a200a64019469712422b4a6b2b88f885bf0af"
+      "bytes": 7342,
+      "sha256": "ca9d1b26c9304197f34e23629d71e2585d8bc076603dd8f66626fca70f2926c1"
     },
     "shadowrocket/domainset/category-ai-!cn.txt": {
-      "bytes": 4482,
-      "sha256": "57b48127045772a3d3d391e8a3988ff8741deb273efbc18a9cba8fc2c1678171"
+      "bytes": 4505,
+      "sha256": "5e1b45cd9add852dae203b86d7fa9038cd1a30521522b9b3c3f85154afedd316"
     },
     "shadowrocket/regex/category-ai-!cn.js": {
       "bytes": 494,
@@ -1776,12 +1776,12 @@
       "sha256": "4866c126e5cc662032ae06dfb12e6041ce7b80f074bd9c7bac6497c9e8ce3fce"
     },
     "shadowrocket/youtube.list": {
-      "bytes": 4875,
-      "sha256": "b1b22969700b54f84e8c4717cbae5b29bf601990fc4286424fc11b57099abcb6"
+      "bytes": 4911,
+      "sha256": "000162a3da4855562a6e4d179a70d4eb3042eb94d6b976adef0bfdfcc066ef7a"
     },
     "shadowrocket/domainset/youtube.txt": {
-      "bytes": 2567,
-      "sha256": "1ecef9341e47797ee33f319f6d84b101b211461295fc64c8ee39f1702ded2127"
+      "bytes": 2590,
+      "sha256": "ddb6d50b7580fa54a719de0f67ecc515c219b4203f7e2fa22e81cebdcd48d9b7"
     },
     "shadowrocket/biliintl.list": {
       "bytes": 443,
@@ -1800,12 +1800,12 @@
       "sha256": "ba8b2176d207c0a20dccd83d3e7f79eb2e1bbd0d890dfc5f99da6ca1bd924953"
     },
     "shadowrocket/google.list": {
-      "bytes": 30493,
-      "sha256": "565a9c5649205eb4098ca9203ec182ea3cb6615ed5e3a8a4dd6fee5bd3830ac9"
+      "bytes": 30580,
+      "sha256": "a00883610b7da0241d29992a2c79f5eca8d6f592610ead13b573c8a8c1648ea0"
     },
     "shadowrocket/domainset/google.txt": {
-      "bytes": 17858,
-      "sha256": "426d2570cc252951f178c0ee0b2b2449a95f95ef6c6210baa312ad5884745b29"
+      "bytes": 17906,
+      "sha256": "7676e0cd0728e9838d5a02e2deaf799659cd121153462d1073369865dc772076"
     },
     "shadowrocket/telegram.list": {
       "bytes": 546,
@@ -2216,12 +2216,12 @@
       "sha256": "d9c4ee537c9bc7df58285dd82a82299a706727a1aacb955fa8f03a08f9df47db"
     },
     "shadowrocket/geolocation-!cn.list": {
-      "bytes": 1044825,
-      "sha256": "472f6baa543a2b074641f281fa9297fe28fe37e5340e62399bcf33960e87ae33"
+      "bytes": 1044902,
+      "sha256": "563db784bad1ee1c17257f6248eafc690fae248e5632b3cfdcebb916dfdefaab"
     },
     "shadowrocket/domainset/geolocation-!cn.txt": {
-      "bytes": 555152,
-      "sha256": "75fc27f126b0430338d2c9dc6f092db1bf0afa31244105626befdc83231e0b2b"
+      "bytes": 555190,
+      "sha256": "dd0602743f97b5617c5f1dc82b909d6fa9a2d387b43a1a1f1af084b13c8d4df4"
     },
     "shadowrocket/regex/geolocation-!cn.js": {
       "bytes": 865,
