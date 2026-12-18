@@ -2,8 +2,8 @@
   "source": {
     "repository": "https://github.com/MetaCubeX/meta-rules-dat",
     "branch": "release",
-    "revision": "5a44a8bcba68372f696b0a933b928137620bec17",
-    "sha256": "efc67820c087c8ab64add55bb659ae8dc539692f799304d817d5a2fc3298937b",
+    "revision": "725a031cddf169efd8b336cf7e2ade7d58f375d1",
+    "sha256": "4bcc438ebd2a3508b99279bb384add33247c9138b20d88dc79aac8bdd0fb5ab9",
     "geoip_sha256": "ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef"
   },
   "categories": {
@@ -462,11 +462,11 @@
       ]
     },
     "apple": {
-      "full_rule_count": 1671,
-      "portable_rule_count": 1671,
+      "full_rule_count": 1673,
+      "portable_rule_count": 1673,
       "shadowrocket_file": "shadowrocket/apple.list",
       "shadowrocket_domainset": "shadowrocket/domainset/apple.txt",
-      "shadowrocket_domainset_count": 1671,
+      "shadowrocket_domainset_count": 1673,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
@@ -885,11 +885,11 @@
       ]
     },
     "gfw": {
-      "full_rule_count": 4470,
-      "portable_rule_count": 4470,
+      "full_rule_count": 4471,
+      "portable_rule_count": 4471,
       "shadowrocket_file": "shadowrocket/gfw.list",
       "shadowrocket_domainset": "shadowrocket/domainset/gfw.txt",
-      "shadowrocket_domainset_count": 4470,
+      "shadowrocket_domainset_count": 4471,
       "shadowrocket_script": null,
       "regexp": [],
       "files": [
@@ -898,11 +898,11 @@
       ]
     },
     "geolocation-!cn": {
-      "full_rule_count": 27431,
-      "portable_rule_count": 37371,
+      "full_rule_count": 26961,
+      "portable_rule_count": 36901,
       "shadowrocket_file": "shadowrocket/geolocation-!cn.list",
       "shadowrocket_domainset": "shadowrocket/domainset/geolocation-!cn.txt",
-      "shadowrocket_domainset_count": 36967,
+      "shadowrocket_domainset_count": 36497,
       "shadowrocket_script": "shadowrocket/regex/geolocation-!cn.js",
       "regexp": [
         {
@@ -1984,12 +1984,12 @@
       "sha256": "afb91c7407820ea89f8586813dee7aa5cd51d5f53806060bd9b0b6a5d1145add"
     },
     "shadowrocket/apple.list": {
-      "bytes": 53430,
-      "sha256": "eeb0d8077427a2506923e29e519a04da5fa7013e44b0b40fe3c6f06e30ab0426"
+      "bytes": 53498,
+      "sha256": "8b79c63e044b196bcf9082155261c21e6562d5fb59621531e456694c220fa9d4"
     },
     "shadowrocket/domainset/apple.txt": {
-      "bytes": 33213,
-      "sha256": "3a0c41bae7d7e23c0199bd2c76ec26f45a0533cb972135dbfd07589592ef8255"
+      "bytes": 33267,
+      "sha256": "cea75f84d70f20dc45989faeae4586dd3293bfb4cdc8c377866f0fac4fe5e28c"
     },
     "shadowrocket/netflix.list": {
       "bytes": 1199,
@@ -2208,20 +2208,20 @@
       "sha256": "54430b0966d1149256f5addb6aaa55482d1a28e7ba31d4120a36af430e6be1f3"
     },
     "shadowrocket/gfw.list": {
-      "bytes": 122481,
-      "sha256": "fa040587e80a40df89791c7058712f3932136ca933aa7443e8b0da4a39338b56"
+      "bytes": 122508,
+      "sha256": "6e65932066f4e37ec7f8c94f31df8de04d27825fd46eaaa6991e7d17deba44b1"
     },
     "shadowrocket/domainset/gfw.txt": {
-      "bytes": 64371,
-      "sha256": "d9c4ee537c9bc7df58285dd82a82299a706727a1aacb955fa8f03a08f9df47db"
+      "bytes": 64385,
+      "sha256": "86c53797b3d938a5514a9f3e8b7fad5d6a4e8f0122ae2cba5d002ae5f591a4c0"
     },
     "shadowrocket/geolocation-!cn.list": {
-      "bytes": 1045141,
-      "sha256": "ca607827720501d1671bb14de6be59ae3e6968df38c42299307e7ae421c7eb04"
+      "bytes": 1027448,
+      "sha256": "a79b9aa65049f89b3c44c26a717d0ddc4d1de36b2de7e9eae29c39a4c2d14154"
     },
     "shadowrocket/domainset/geolocation-!cn.txt": {
-      "bytes": 555312,
-      "sha256": "a321f035c193c2a01ff4c9f1d11fddf0bd611d38e37834e630744197c4a00fcf"
+      "bytes": 540591,
+      "sha256": "3617a398ed9eff74d97677318e58f9e0b41ece4c287eb6f9e05b1bcbca1e746c"
     },
     "shadowrocket/regex/geolocation-!cn.js": {
       "bytes": 865,
