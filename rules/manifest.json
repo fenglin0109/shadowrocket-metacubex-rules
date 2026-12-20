@@ -2,8 +2,8 @@
   "source": {
     "repository": "https://github.com/MetaCubeX/meta-rules-dat",
     "branch": "release",
-    "revision": "3fb74e1cd36cfcd3aa11a01ba60a6533899a20c8",
-    "sha256": "a2649047390a543369f7b48e473a18ee0074fb034e15f1a3fecb2d593988016a",
+    "revision": "1e3306cd6e737c7c35c48d8c8297f9cb79d1fb8c",
+    "sha256": "9a8ec164b9b9f15636d2f8c10ebb3340d39e9d54dd2a541e368aa55fd76b12ca",
     "geoip_sha256": "ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef"
   },
   "categories": {
@@ -80,11 +80,11 @@
       ]
     },
     "category-ai-!cn": {
-      "full_rule_count": 242,
-      "portable_rule_count": 241,
+      "full_rule_count": 250,
+      "portable_rule_count": 249,
       "shadowrocket_file": "shadowrocket/category-ai-!cn.list",
       "shadowrocket_domainset": "shadowrocket/domainset/category-ai-!cn.txt",
-      "shadowrocket_domainset_count": 241,
+      "shadowrocket_domainset_count": 249,
       "shadowrocket_script": "shadowrocket/regex/category-ai-!cn.js",
       "regexp": [
         {
@@ -898,11 +898,11 @@
       ]
     },
     "geolocation-!cn": {
-      "full_rule_count": 26962,
-      "portable_rule_count": 36902,
+      "full_rule_count": 26975,
+      "portable_rule_count": 36915,
       "shadowrocket_file": "shadowrocket/geolocation-!cn.list",
       "shadowrocket_domainset": "shadowrocket/domainset/geolocation-!cn.txt",
-      "shadowrocket_domainset_count": 36498,
+      "shadowrocket_domainset_count": 36511,
       "shadowrocket_script": "shadowrocket/regex/geolocation-!cn.js",
       "regexp": [
         {
@@ -1756,12 +1756,12 @@
       "sha256": "c02f6bb44767fd2fa2a9aaa9255bdde82700bfe30db4059d86efdf3d0b787cac"
     },
     "shadowrocket/category-ai-!cn.list": {
-      "bytes": 7401,
-      "sha256": "40e477752ddbf9821986ce620dfb7806db3a0d1d1beb1b9e8da4f593f5571bf9"
+      "bytes": 7596,
+      "sha256": "15e39e4729f2f131887a971e5a931c417664b6fcc796f6e513f32ae29fb66755"
     },
     "shadowrocket/domainset/category-ai-!cn.txt": {
-      "bytes": 4538,
-      "sha256": "d225961a0f6d55ff24976640f7bb6dd254c314755c9de1aba87706e4e8410967"
+      "bytes": 4629,
+      "sha256": "95d7eca88d3f828221a6f6719869569cd815145c0280c8918bb43cd5bc532a77"
     },
     "shadowrocket/regex/category-ai-!cn.js": {
       "bytes": 494,
@@ -2216,12 +2216,12 @@
       "sha256": "ef6f2f255385033ade1de177f648256696bcbbcd7a45c3e0528cb280f969d92f"
     },
     "shadowrocket/geolocation-!cn.list": {
-      "bytes": 1027473,
-      "sha256": "f0c74ecd72d8ecc5b7c2653f710042bb98f94bc00ae412c94b924fcc06b0891a"
+      "bytes": 1027816,
+      "sha256": "b3cc22a456d2778735614281d1c06e488fe81b7a7fd3c5d5475d14f11e0d1594"
     },
     "shadowrocket/domainset/geolocation-!cn.txt": {
-      "bytes": 540603,
-      "sha256": "56f9e8bd98ac3ef28bfa0c441480261b55c8128abdcb982b8d5380735e5ec536"
+      "bytes": 540777,
+      "sha256": "9ee5f390b527a1ec049074bef75cf3a9a3cad9b253419b4e30c4eb42795e4996"
     },
     "shadowrocket/regex/geolocation-!cn.js": {
       "bytes": 865,
